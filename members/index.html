@@ -10,304 +10,323 @@
   <link rel="stylesheet" href="/assets/style.css">
 
   <style>
-    :root {
-      --members-navy: var(--navy, #192940);
-      --members-gold: var(--gold, #c9a96e);
-      --members-muted: var(--muted, #687386);
-      --members-line: var(--line, #d8dce2);
-      --members-paper: #fbfaf7;
-    }
-
-    .members-hero .page-hero-inner { max-width: 1120px; }
-    .members-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: .65rem;
-      margin: 0 0 1rem;
-      color: var(--members-gold);
-      font-size: .76rem;
-      font-weight: 700;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-    }
-    .members-eyebrow::before {
-      content: "";
-      display: inline-block;
-      width: 2rem;
-      height: 1px;
-      background: currentColor;
-    }
+    /* ===== Members directory ===== */
     .members-intro { max-width: 700px; }
     .members-intro p { max-width: 66ch; }
 
     .members-overview {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1px;
-      margin: 2.5rem 0 0;
-      overflow: hidden;
-      border: 1px solid var(--members-line);
-      background: var(--members-line);
-      border-radius: 8px;
+      margin: 44px 0 0;
+      border-top: 1px solid rgba(201, 169, 110, .45);
     }
     .members-overview-item {
-      min-height: 100px;
-      padding: 1.25rem 1.4rem;
-      background: var(--white, #fff);
+      padding: 20px 24px 0 0;
+    }
+    .members-overview-item + .members-overview-item {
+      padding-left: 24px;
+      border-left: 1px solid rgba(255, 255, 255, .12);
     }
     .members-overview-number {
       display: block;
-      margin-bottom: .35rem;
-      color: var(--members-navy);
-      font-family: "Playfair Display", Georgia, serif;
-      font-size: 1.7rem;
-      line-height: 1.1;
+      font-family: 'Playfair Display', serif;
+      font-size: 34px;
+      line-height: 1;
+      color: var(--gold-light);
     }
     .members-overview-label {
-      color: var(--members-muted);
-      font-size: .83rem;
-      line-height: 1.45;
+      display: block;
+      margin-top: 8px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: #c4ccda;
     }
 
     .members-section-heading {
-      display: flex;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 24px 60px;
       align-items: end;
-      justify-content: space-between;
-      gap: 1.5rem;
-      margin-bottom: 2rem;
+      margin-bottom: 34px;
     }
-    .members-section-heading .section-heading { margin-bottom: 0; }
-    .members-section-heading p { max-width: 55ch; }
+    .members-section-heading .section-heading { margin: 0; }
+    .members-section-heading h2 { margin-bottom: 0; }
+    .members-section-heading > p { margin: 0; color: var(--muted); }
 
+    /* Toolbar */
     .members-toolbar {
       display: flex;
-      align-items: end;
+      align-items: center;
       justify-content: space-between;
-      gap: 1.25rem;
-      flex-wrap: wrap;
-      margin-bottom: 1.5rem;
-      padding: 1.25rem;
-      border: 1px solid var(--members-line);
-      border-radius: 8px;
-      background: var(--members-paper);
+      gap: 16px;
+      margin-bottom: 22px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
     }
-    .members-search { flex: 1 1 320px; max-width: 520px; }
+    .members-search { flex: 0 1 440px; min-width: 0; }
     .members-search label {
-      display: block;
-      margin-bottom: .5rem;
-      color: var(--members-navy);
-      font-size: .82rem;
-      font-weight: 700;
+      position: absolute;
+      width: 1px; height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
     }
     .members-search-field { position: relative; }
     .members-search-field input {
-      box-sizing: border-box;
       width: 100%;
       min-height: 48px;
-      padding: .8rem 2.8rem .8rem 1rem;
-      border: 1px solid var(--members-line);
-      border-radius: 5px;
+      padding: 12px 16px 12px 44px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
       background: #fff;
-      color: var(--ink, #192940);
+      color: var(--ink);
       font: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color .2s, box-shadow .2s;
     }
-    .members-search-field input:focus-visible,
-    .members-clear:focus-visible,
-    .member-card-action:focus-visible {
-      outline: 2px solid var(--members-gold);
-      outline-offset: 3px;
+    .members-search-field input:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(201, 169, 110, .2);
     }
     .members-search-icon {
       position: absolute;
+      left: 17px;
       top: 50%;
-      right: 1rem;
-      transform: translateY(-50%);
-      color: var(--members-muted);
+      transform: translateY(-52%);
+      color: var(--gold);
+      font-size: 18px;
       pointer-events: none;
     }
-    .members-results {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: .65rem 1rem;
-      color: var(--members-muted);
-      font-size: .88rem;
+    .members-results { display: flex; align-items: center; gap: 14px; }
+    .members-count {
+      margin: 0;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--muted);
     }
-    .members-count { margin: 0; }
     .members-clear {
-      padding: .25rem 0;
+      padding: 0;
       border: 0;
-      background: transparent;
-      color: var(--members-navy);
+      background: none;
+      color: var(--navy);
       font: inherit;
+      font-size: 13px;
       font-weight: 700;
       text-decoration: underline;
       text-underline-offset: 3px;
       cursor: pointer;
     }
+    .members-clear:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
+    /* Cards */
     .members-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.25rem;
-      align-items: stretch;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
     }
     .member-card {
       position: relative;
       display: flex;
       flex-direction: column;
-      min-width: 0;
-      height: 100%;
-      padding: clamp(1.25rem, 3vw, 2rem);
-      border: 1px solid var(--members-line);
-      border-radius: 8px;
-      background: var(--white, #fff);
-      box-shadow: 0 5px 18px rgb(25 41 64 / 4%);
-      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #fff;
+      transition: transform .25s, box-shadow .25s, border-color .25s;
     }
+    .member-card[hidden] { display: none; }
     .member-card:hover {
-      transform: translateY(-3px);
-      border-color: #c9b58f;
-      box-shadow: 0 12px 28px rgb(25 41 64 / 9%);
+      transform: translateY(-4px);
+      border-color: rgba(201, 169, 110, .7);
+      box-shadow: 0 18px 40px rgba(25, 41, 64, .1);
     }
-    .member-card[hidden] { display: none !important; }
     .member-card-top {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      margin-bottom: 1.35rem;
+      position: relative;
+      padding: 34px 26px 22px;
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(201, 169, 110, .16), transparent 62%),
+        linear-gradient(180deg, #f7f6f2, #fff);
+      border-top: 3px solid var(--gold);
     }
     .member-avatar {
-  display: block;
-  flex: 0 0 76px;
-  width: 76px;
-  height: 76px;
-  object-fit: cover;
-  object-position: center;
-  border: 1px solid var(--members-gold);
-  border-radius: 50%;
-}
+      display: block;
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 20px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      box-shadow: 0 0 0 1px var(--gold), 0 10px 24px rgba(25, 41, 64, .14);
+      background: var(--paper);
+    }
     .member-name {
-      margin: 0 0 .4rem;
-      color: var(--members-navy);
-      font-family: "Playfair Display", Georgia, serif;
-      font-size: clamp(1.2rem, 2vw, 1.5rem);
-      line-height: 1.2;
+      margin: 0;
+      font-size: 26px;
+      color: var(--navy);
     }
     .member-role {
-      margin: 0;
-      color: var(--members-muted);
-      font-size: .9rem;
-      line-height: 1.5;
+      margin: 12px 0 0;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.75;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+      color: #8a6a2f;
+    }
+    .member-body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      padding: 0 26px 26px;
+      text-align: center;
     }
     .member-tags {
       display: flex;
       flex-wrap: wrap;
-      gap: .5rem;
-      margin-bottom: 1.1rem;
+      justify-content: center;
+      gap: 6px;
+      min-height: 26px;
     }
     .member-tag {
       display: inline-flex;
       align-items: center;
-      min-height: 28px;
-      padding: .25rem .6rem;
-      border: 1px solid var(--members-line);
-      border-radius: 3px;
-      color: var(--members-navy);
-      font-size: .72rem;
+      padding: 4px 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      font-size: 10.5px;
       font-weight: 700;
-      letter-spacing: .045em;
+      letter-spacing: .5px;
+      color: var(--navy);
+      background: #fff;
     }
     .member-tag--gold {
-      border-color: #e0cfad;
-      background: #fbf7ef;
-      color: #765a2b;
+      border-color: rgba(201, 169, 110, .55);
+      background: rgba(201, 169, 110, .12);
+      color: #7a5c24;
     }
     .member-divider {
-      width: 2.5rem;
-      height: 2px;
-      margin: .1rem 0 1rem;
-      background: var(--members-gold);
+      width: 34px;
+      height: 1px;
+      margin: 20px auto;
+      background: var(--gold);
     }
     .member-card-description {
       flex: 1;
-      margin: 0 0 1.5rem;
-      color: var(--members-muted);
-      line-height: 1.75;
+      margin: 0 0 24px;
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--muted);
     }
     .member-card-action {
-      display: inline-flex;
+      display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 1rem;
-      align-self: flex-start;
-      min-height: 44px;
-      margin-top: auto;
-      padding: .75rem 1rem;
-      border: 1px solid var(--members-navy);
-      border-radius: 4px;
-      background: var(--members-navy);
-      color: #fff;
-      font-size: .88rem;
+      gap: 12px;
+      margin: 0 -26px -26px;
+      padding: 16px 26px;
+      border-top: 1px solid var(--line);
+      color: var(--navy);
+      font-size: 12px;
       font-weight: 700;
+      letter-spacing: .5px;
       text-decoration: none;
-      transition: background .2s ease, color .2s ease;
+      transition: background .2s, color .2s;
     }
-    .member-card-action:hover {
-      background: #fff;
-      color: var(--members-navy);
+    .member-card-action::after {
+      content: "";
+      position: absolute;
+      inset: 0;
     }
-    .member-card-action span { font-size: 1.05rem; }
+    .member-card-action span:last-child {
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      color: #8a6a2f;
+      transition: background .2s, color .2s;
+    }
+    .member-card:hover .member-card-action { background: var(--navy); color: #fff; }
+    .member-card:hover .member-card-action span:last-child { background: var(--gold); color: var(--navy); }
+    .member-card-action:focus-visible { outline: 2px solid var(--gold); outline-offset: -4px; }
+
     .members-empty {
-      margin: 1rem 0 0;
-      padding: 2rem;
-      border: 1px dashed var(--members-line);
-      border-radius: 8px;
-      color: var(--members-muted);
+      margin: 0;
+      padding: 30px;
+      border: 1px dashed var(--line);
+      color: var(--muted);
       text-align: center;
     }
+
     .members-note {
       display: flex;
-      align-items: start;
-      gap: .85rem;
-      margin-top: 2rem;
-      padding: 1.1rem 1.25rem;
-      border-left: 3px solid var(--members-gold);
-      background: var(--members-paper);
-      color: var(--members-muted);
-      font-size: .9rem;
-      line-height: 1.65;
+      gap: 14px;
+      align-items: flex-start;
+      margin-top: 34px;
+      padding: 20px 24px;
+      border-left: 3px solid var(--gold);
+      background: #f0ede5;
     }
-    .members-note strong { color: var(--members-navy); }
-    .members-note p { margin: 0; }
+    .members-note > span { color: var(--gold); }
+    .members-note p { margin: 0; font-size: 14px; color: var(--ink); }
+    .members-note a { color: var(--navy); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 
-    @media (max-width: 760px) {
-      .members-overview { grid-template-columns: 1fr; }
-      .members-overview-item { min-height: auto; padding: 1rem 1.15rem; }
-      .members-overview-number { font-size: 1.45rem; }
-      .members-section-heading { display: block; }
-      .members-section-heading > p { margin-top: 1rem; }
-      .members-grid { grid-template-columns: 1fr; }
+    .members-cta .button { margin-top: 10px; }
+
+    @media (max-width: 980px) {
+      .members-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
-    @media (max-width: 440px) {
-      .member-card-top { align-items: flex-start; gap: .8rem; }
-      .member-avatar { flex-basis: 60px; width: 60px; height: 60px; font-size: 1.1rem; }
-      .members-toolbar { padding: 1rem; }
-      .member-card { padding: 1.15rem; }
+    @media (max-width: 760px) {
+      .members-section-heading { grid-template-columns: 1fr; }
+      .members-toolbar { flex-direction: column; align-items: stretch; }
+      .members-search { flex-basis: auto; }
+      .members-results { justify-content: space-between; }
+    }
+    @media (max-width: 620px) {
+      .members-grid { grid-template-columns: 1fr; }
+      .members-overview { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .members-overview-item, .members-overview-item + .members-overview-item { padding: 16px 10px 0; }
+      .members-overview-item:first-child { padding-left: 0; }
+      .members-overview-number { font-size: 26px; }
+      .members-overview-label { font-size: 9.5px; letter-spacing: .8px; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .member-card, .member-card-action { transition: none; }
+      .member-card, .member-card-action, .member-card-action span:last-child { transition: none; }
       .member-card:hover { transform: none; }
     }
   </style>
+
+  <!-- Sharing and search engines -->
+  <link rel="canonical" href="https://escld.eu/members/index.html">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="European Student Council for Law and Diplomacy">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:title" content="Our Representative Members | ESCLD">
+  <meta property="og:description" content="Meet the representative members of the European Student Council for Law and Diplomacy.">
+  <meta property="og:url" content="https://escld.eu/members/index.html">
+  <meta property="og:image" content="https://escld.eu/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ESCLD logo and motto on a navy background">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="https://escld.eu/members/index.html">
+  <link rel="alternate" hreflang="fr" href="https://escld.eu/fr/members/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://escld.eu/members/index.html">
+  <script src="/assets/lang.js" defer></script>
 </head>
 
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <div class="topline">
-    <div class="section-inner">European Student Council for Law and Diplomacy</div>
-  </div>
+  <div class="topline"></div>
 
   <header class="site-header">
     <div class="nav-wrap">
@@ -331,6 +350,7 @@
         <a href="/members/index.html" aria-current="page">Members</a>
         <a href="/join.html">Join us</a>
         <a class="nav-cta" href="/contact.html">Contact ↗</a>
+        <div class="lang-switch" data-lang-switch role="group" aria-label="Language"><a href="/members/index.html" hreflang="en" lang="en" aria-current="true" aria-label="English">EN</a><a href="/fr/members/index.html" hreflang="fr" lang="fr" aria-label="Français">FR</a></div>
       </nav>
     </div>
   </header>
@@ -348,16 +368,16 @@
 
         <div class="members-overview" aria-label="Membership directory overview">
           <div class="members-overview-item">
+            <span class="members-overview-number">03</span>
+            <span class="members-overview-label">Representatives</span>
+          </div>
+          <div class="members-overview-item">
             <span class="members-overview-number">01</span>
-            <span class="members-overview-label">Executive Board members</span>
+            <span class="members-overview-label">Executive Board</span>
           </div>
           <div class="members-overview-item">
             <span class="members-overview-number">02</span>
-            <span class="members-overview-label">Councils directors</span>
-          </div>
-          <div class="members-overview-item">
-            <span class="members-overview-number">00</span>
-            <span class="members-overview-label">Department coordinator</span>
+            <span class="members-overview-label">Council Directors</span>
           </div>
         </div>
       </div>
@@ -396,75 +416,66 @@
         </div>
 
         <div class="members-grid" id="members-grid">
-          <article class="member-card" data-member data-search="alvin nowakowski founding president executive board constitutional law legal theory council director">
+          <article class="member-card" data-member data-search="founding president executive board justice litigation constitutional law legal theory council director">
             <div class="member-card-top">
-              <img
-                  class="member-avatar"
-                  src="/assets/president.jpg"
-                  alt="Portrait of Alvin N.">
-              <div>
-                <h3 class="member-name">Alvin N.</h3>
-                <p class="member-role">Founding President<br>Justice and Litigation Council Director<br>Constitutional Law and Legal Theory Council Director</p>
+              <img class="member-avatar" src="/assets/president.jpg" alt="Portrait of Alvin N." width="112" height="112" loading="lazy">
+              <h3 class="member-name">Alvin N.</h3>
+              <p class="member-role">Founding President<br>Justice and Litigation Council Director<br>Constitutional Law and Legal Theory Council Director</p>
+            </div>
+            <div class="member-body">
+              <div class="member-tags">
+                <span class="member-tag member-tag--gold">Executive Board</span>
+                <span class="member-tag">Council Director</span>
               </div>
+              <div class="member-divider" aria-hidden="true"></div>
+              <p class="member-card-description">
+                Interested in law, diplomacy, European affairs and international relations, with a commitment to building an open space for academic exchange and cooperation.
+              </p>
+              <a class="member-card-action" href="/members/president.html" aria-label="View Alvin N.’s digital card">
+                <span>View digital card</span><span aria-hidden="true">↗</span>
+              </a>
             </div>
-            <div class="member-tags">
-              <span class="member-tag member-tag--gold">Executive Board</span>
-              <span class="member-tag">Council Director</span>
-            </div>
-            <div class="member-divider" aria-hidden="true"></div>
-            <p class="member-card-description">
-              Interested in law, diplomacy, European affairs and international relations, with a commitment to building an open space for academic exchange and cooperation.
-            </p>
-            <a class="member-card-action" href="/members/president.html" aria-label="View Alvin Nowakowski’s digital card">
-              <span>View digital card</span><span aria-hidden="true">↗</span>
-            </a>
           </article>
 
-          <article class="member-card" data-member data-search="norah b. human rights and fundamental freedoms council director">
+          <article class="member-card" data-member data-search="human rights fundamental freedoms council director">
             <div class="member-card-top">
-               <img
-                  class="member-avatar"
-                  src="/assets/human-rights-and-fundamental-freedoms-council-director.jpg"
-                  alt="Portrait of Norah B.">
-              <div>
-                <h3 class="member-name">Norah B.</h3>
-                <p class="member-role">Human Rights and Fundamental Freedoms Council Director</p>
+              <img class="member-avatar" src="/assets/human-rights-and-fundamental-freedoms-council-director.jpg" alt="Portrait of Norah B." width="112" height="112" loading="lazy">
+              <h3 class="member-name">Norah B.</h3>
+              <p class="member-role">Human Rights and Fundamental Freedoms Council Director</p>
+            </div>
+            <div class="member-body">
+              <div class="member-tags">
+                <span class="member-tag">Council Director</span>
               </div>
+              <div class="member-divider" aria-hidden="true"></div>
+              <p class="member-card-description">
+                Fights for human rights and fundamental freedoms.
+              </p>
+              <a class="member-card-action" href="/members/human-rights-and-fundamental-freedoms-council-director.html" aria-label="View Norah B.’s digital card">
+                <span>View digital card</span><span aria-hidden="true">↗</span>
+              </a>
             </div>
-            <div class="member-tags">
-              <span class="member-tag">Council Director</span>
-            </div>
-            <div class="member-divider" aria-hidden="true"></div>
-            <p class="member-card-description">
-              Fights for human rights and fundamental freedoms.
-            </p>
-            <a class="member-card-action" href="/members/human-rights-and-fundamental-freedoms-council-director.html" aria-label="View norah b’s digital card">
-              <span>View digital card</span><span aria-hidden="true">↗</span>
-            </a>
           </article>
 
-          <article class="member-card" data-member data-search="jade bourbier communication manager comms">
+          <article class="member-card" data-member data-search="communications manager comms media">
             <div class="member-card-top">
-               <img
-                  class="member-avatar"
-                  src="/assets/comms-manager.jpg"
-                  alt="Portrait of Jade B.">
-              <div>
-                <h3 class="member-name">Jade B.</h3>
-                <p class="member-role">Comms Manager</p>
+              <img class="member-avatar" src="/assets/comms-manager.jpg" alt="Portrait of Jade B." width="112" height="112" loading="lazy">
+              <h3 class="member-name">Jade B.</h3>
+              <p class="member-role">Communications Manager</p>
+            </div>
+            <div class="member-body">
+              <div class="member-tags">
+                <span class="member-tag">Communications</span>
               </div>
+              <div class="member-divider" aria-hidden="true"></div>
+              <p class="member-card-description">
+                Law student representative with an interest in communications and business law.
+              </p>
+              <a class="member-card-action" href="/members/comms-manager.html" aria-label="View Jade B.’s digital card">
+                <span>View digital card</span><span aria-hidden="true">↗</span>
+              </a>
             </div>
-            <div class="member-tags">
-            </div>
-            <div class="member-divider" aria-hidden="true"></div>
-            <p class="member-card-description">
-              Law student representative with an interest in communications and business law.
-            </p>
-            <a class="member-card-action" href="/members/comms-manager.html" aria-label="View no one’s digital card">
-              <span>View digital card</span><span aria-hidden="true">↗</span>
-            </a>
           </article>
-          
         </div>
 
         <p class="members-empty" id="members-empty" role="status" hidden>
@@ -479,7 +490,7 @@
     </section>
 
    
-<section class="dark-section">
+<section class="section dark-section members-cta">
   <div class="section-inner">
     <div class="two-col">
       <div>
@@ -493,12 +504,7 @@
           to intellectual exchange, academic collaboration, and meaningful initiatives.
         </p>
 
-        <div style="display: flex; flex-direction: row; gap: 24px; flex-wrap: wrap;">
-
-             <a href="/join.html">
-             Join us 💙 ↗
-             </a>
-      </div>
+        <a class="button" href="/join.html">Join the ESCLD <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </div>
@@ -541,7 +547,7 @@
       </div>
       <div class="footer-bottom">
         <span>© <span data-year></span> European Student Council for Law and Diplomacy</span>
-        <span>Du droit naissent les voix qui rapprochent les nations</span>
+        <span lang="fr">Du droit naissent les voix qui rapprochent les nations</span>
       </div>
     </div>
   </footer>

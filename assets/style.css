@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+@import url('fonts.css');
 
 :root {
     --navy: #192940;
@@ -907,4 +907,277 @@ h1 em {
 /* Blue titles for the three areas of interest */
 .dark-section .feature-card h3 {
     color: #244A80;
+}
+
+/* Readable text on the white cards of the dark section (WCAG AA) */
+.dark-section .feature-card p {
+    color: var(--muted);
+}
+
+/* Readable key figures when they sit on a light section */
+.section:not(.dark-section) .stat strong {
+    color: #8a6a2f;
+}
+
+.section:not(.dark-section) .stat span {
+    color: var(--muted);
+}
+
+/* ===== Council pages ===== */
+.council-badge {
+    display: inline-grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    margin: 28px 0 22px;
+    border: 1px solid rgba(201, 169, 110, .65);
+    border-radius: 50%;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--gold-light);
+}
+.council-kicker {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--gold-light);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.council-lead {
+    max-width: 780px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(20px, 2.2vw, 26px);
+    line-height: 1.4;
+    color: var(--gold-light) !important;
+}
+.council-pillars {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 40px;
+    border-top: 1px solid rgba(201, 169, 110, .45);
+}
+.council-pillar { padding: 20px 24px 0 0; }
+.council-pillar + .council-pillar { padding-left: 24px; border-left: 1px solid rgba(255, 255, 255, .12); }
+.council-pillar strong {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 500;
+    color: #fff;
+}
+.council-pillar span { display: block; margin-top: 6px; font-size: 13px; color: #c4ccda; }
+
+.council-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+.council-field {
+    position: relative;
+    padding: 28px 28px 26px 84px;
+    border: 1px solid var(--line);
+    background: #fff;
+}
+.council-field-num {
+    position: absolute;
+    left: 28px;
+    top: 26px;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    line-height: 1;
+    color: var(--gold);
+}
+.council-field h3 { margin: 0 0 8px; font-size: 22px; color: var(--navy); }
+.council-field p { margin: 0 0 14px; font-size: 14px; color: var(--muted); }
+
+.council-questions { margin: 0; padding: 0; list-style: none; counter-reset: q; }
+.council-questions li {
+    position: relative;
+    padding: 14px 0 14px 44px;
+    border-bottom: 1px solid rgba(255, 255, 255, .12);
+    color: #e7eaf0;
+    counter-increment: q;
+}
+.council-questions li::before {
+    content: counter(q, upper-roman);
+    position: absolute;
+    left: 0;
+    top: 14px;
+    width: 30px;
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+}
+
+.council-glance {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+.glance-card {
+    display: flex;
+    flex-direction: column;
+    padding: 26px;
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--gold);
+    background: #fff;
+}
+.glance-label {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: #8a6a2f;
+}
+.glance-card h3 { margin: 12px 0 8px; font-size: 22px; color: var(--navy); }
+.glance-card p { margin: 0; font-size: 14px; color: var(--muted); }
+.glance-card .text-link { margin-top: auto; padding-top: 20px; align-self: flex-start; }
+.glance-person { display: flex; align-items: center; gap: 14px; margin-top: 14px; }
+.glance-person img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 1px var(--gold);
+}
+.glance-person strong { display: block; font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 500; color: var(--navy); }
+.glance-person span { font-size: 12px; color: var(--muted); }
+.glance-number { font-family: 'Playfair Display', serif; font-size: 40px; line-height: 1; color: var(--navy); margin-top: 12px; }
+
+.council-note {
+    margin-top: 28px;
+    padding: 16px 20px;
+    border-left: 3px solid var(--gold);
+    background: #f0ede5;
+    font-size: 13px;
+    color: var(--ink);
+}
+
+.council-nav { margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--line); }
+.council-nav-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.council-nav-list a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--navy);
+    font-size: 12.5px;
+    font-weight: 600;
+    transition: border-color .2s, background .2s;
+}
+.council-nav-list a span { font-family: 'Playfair Display', serif; color: var(--gold); }
+.council-nav-list a:hover { border-color: var(--gold); background: #fbf8f1; }
+
+/* Councils directory cards */
+.council-card { position: relative; transition: transform .25s, box-shadow .25s, border-color .25s; border-top: 3px solid var(--gold); }
+.council-card:hover { transform: translateY(-4px); border-color: rgba(201, 169, 110, .7); box-shadow: 0 18px 40px rgba(25, 41, 64, .1); }
+.council-card .icon {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border: 1px solid rgba(201, 169, 110, .65);
+    border-radius: 50%;
+    font-size: 17px;
+    color: #8a6a2f;
+}
+.council-card h3 a { color: var(--navy); }
+.council-card h3 a::after { content: ""; position: absolute; inset: 0; }
+.council-card .council-card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 20px;
+}
+.council-card .council-card-more { font-size: 12px; font-weight: 700; color: var(--navy); }
+.council-card-propose { grid-column: span 2; background: var(--navy); border-color: var(--navy); color: #fff; }
+.council-card-propose h3,
+.council-card-propose h3 a { color: #fff; }
+.council-card-propose p { color: #c4ccda; }
+.council-card-propose .icon { color: var(--gold-light); }
+.council-card-propose .council-card-more { color: var(--gold-light); }
+
+@media (max-width: 860px) {
+    .council-fields, .council-glance { grid-template-columns: 1fr; }
+    .council-card-propose { grid-column: auto; }
+}
+@media (max-width: 620px) {
+    .council-pillars { grid-template-columns: 1fr; }
+    .council-pillar, .council-pillar + .council-pillar { padding: 14px 0; border-left: 0; border-bottom: 1px solid rgba(255, 255, 255, .12); }
+    .council-field { padding: 24px 22px 22px 70px; }
+    .council-field-num { left: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .council-card { transition: none; }
+    .council-card:hover { transform: none; }
+}
+
+/* Links inside notices */
+.notice a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Official logo in the home hero */
+.hero-seal--logo {
+    width: min(100%, 380px);
+    border-color: rgba(201, 169, 110, .35);
+}
+.hero-seal--logo:before { inset: 18px; border-color: rgba(201, 169, 110, .18); }
+.hero-seal--logo:after { display: none; }
+.hero-logo {
+    position: relative;
+    z-index: 1;
+    width: 84%;
+    height: auto;
+}
+@media (max-width: 760px) {
+    .hero-seal--logo { width: min(100%, 260px); }
+}
+
+/* Language switch (EN / FR) */
+.lang-switch {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px;
+    border: 1px solid rgba(255, 255, 255, .22);
+    border-radius: 999px;
+}
+.lang-switch a {
+    display: inline-grid;
+    place-items: center;
+    min-width: 32px;
+    padding: 5px 9px !important;
+    border: 0 !important;
+    border-radius: 999px;
+    color: #c4ccda !important;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: .8px;
+    transition: background .2s, color .2s;
+}
+.lang-switch a:hover { color: #fff !important; }
+.lang-switch a[aria-current="true"] { background: var(--gold); color: var(--navy) !important; }
+.lang-switch a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+@media (max-width: 760px) {
+    .main-nav .lang-switch { align-self: flex-start; margin-top: 12px; }
+}
+
+/* Header: keep the brand on one line now that the language switch is in the menu */
+.brand-name { white-space: nowrap; }
+@media (max-width: 1320px) and (min-width: 761px) {
+    .main-nav { gap: 15px; }
+    .nav-cta { padding: 9px 12px; }
+}
+@media (max-width: 1120px) and (min-width: 761px) {
+    .brand { min-width: 0; }
+    .brand-sub { display: none; }
+    .main-nav { gap: 11px; font-size: 11px; }
+}
+@media (max-width: 1000px) and (min-width: 761px) {
+    .site-header .brand > span { display: none; }
 }
