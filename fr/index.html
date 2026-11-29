@@ -8,513 +8,13 @@
 
   <title>European Student Council for Law and Diplomacy</title>
 
-  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css">
-
-  <style>
-    /* Main access categories */
-
-    .directory-section {
-      padding: 76px 24px;
-      background: #101e35;
-      color: #fff;
-      border-top: 1px solid #282828;
-      border-bottom: 1px solid #282828;
-    }
-
-    .directory-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    .directory-heading {
-      max-width: 700px;
-      margin: 0 auto 34px;
-      text-align: center;
-    }
-
-    .directory-label {
-      color: #d9b76d;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-
-    .directory-heading h2 {
-      margin: 12px 0;
-      color: #fff;
-      font-size: clamp(28px, 4vw, 40px);
-    }
-
-    .directory-heading p {
-      color: #bdbdbd;
-      line-height: 1.8;
-    }
-
-    .directory-categories {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .directory-category {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      min-height: 190px;
-      padding: 25px;
-      border: 1px solid #655638;
-      border-radius: 8px;
-      background: #142239;
-      color: #fff;
-      text-decoration: none;
-      transition: background .2s, border-color .2s, transform .2s;
-    }
-
-    .directory-category:hover {
-      background: #1a2b45;
-      border-color: #d9b76d;
-      transform: translateY(-3px);
-    }
-
-    .directory-category:focus-visible {
-      outline: 2px solid #d9b76d;
-      outline-offset: 3px;
-    }
-
-    .directory-category-icon {
-      display: grid;
-      place-items: center;
-      width: 42px;
-      height: 42px;
-      margin-bottom: 22px;
-      border-radius: 8px;
-      background: #263650;
-      color: #e2c47f;
-      font-size: 21px;
-    }
-
-    .directory-category strong {
-      display: block;
-      color: #fff;
-      font-size: 17px;
-      line-height: 1.5;
-    }
-
-    .directory-category span:last-child {
-      display: block;
-      margin-top: 18px;
-      color: #e2c47f;
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-    /* Latest news, publication and events */
-    .home-news {
-      padding: 80px 24px;
-      background: #101e35;
-      color: #fff;
-      border-top: 1px solid #282828;
-    }
-    .home-news-inner { max-width: 1100px; margin: 0 auto; }
-    .home-news-heading {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 20px;
-      margin-bottom: 30px;
-    }
-    .home-news-heading h2 { margin: 12px 0 0; color: #fff; font-size: clamp(28px, 4vw, 40px); }
-    .home-news-all { color: #e2c47f; font-size: 13px; font-weight: 700; white-space: nowrap; }
-    .home-news-all:hover { color: #fff; }
-
-    .home-news-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-      gap: 20px;
-    }
-    .home-pub {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      padding: 32px;
-      background: #fff;
-      color: var(--ink);
-      border-top: 3px solid #d9b76d;
-      transition: transform .25s, box-shadow .25s;
-    }
-    .home-pub:hover { transform: translateY(-4px); box-shadow: 0 20px 44px rgba(0, 0, 0, .35); }
-    .home-pub-top { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 22px; }
-    .home-pub-kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: #8a6a2f;
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-    .home-pub-kicker::before { content: ""; width: 22px; height: 1px; background: currentColor; }
-    .home-pub-ref { color: var(--muted); font-size: 11px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; }
-    .home-pub-council { color: var(--navy); font-size: 12px; font-weight: 700; }
-    .home-pub h3 { margin: 10px 0 12px; font-size: clamp(23px, 2.4vw, 29px); line-height: 1.25; }
-    .home-pub-link { color: var(--navy); }
-    .home-pub-link::after { content: ""; position: absolute; inset: 0; }
-    .home-pub p { flex: 1; margin: 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
-    .home-pub-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-top: 26px;
-      padding-top: 18px;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 12px;
-    }
-    .home-pub-read { display: inline-flex; align-items: center; gap: 10px; color: var(--navy); font-weight: 700; }
-    .home-pub-read span {
-      display: grid; place-items: center; width: 30px; height: 30px;
-      border: 1px solid #c9a96e; border-radius: 50%; color: #8a6a2f;
-      transition: background .2s, color .2s;
-    }
-    .home-pub:hover .home-pub-read span { background: #c9a96e; color: var(--navy); }
-
-    .home-events {
-      display: flex;
-      flex-direction: column;
-      padding: 32px;
-      border: 1px solid #655638;
-      background: #142239;
-    }
-    .home-events .home-pub-kicker { color: #e2c47f; }
-    .home-events h3 { margin: 12px 0 0; color: #fff; font-size: 26px; }
-    .home-events-empty {
-      display: flex;
-      flex: 1;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 22px;
-      margin-top: 22px;
-      padding-top: 22px;
-      border-top: 1px solid rgba(255, 255, 255, .12);
-    }
-    .home-events-empty p { margin: 0; color: #c0c8d4; font-size: 14px; line-height: 1.75; }
-    .home-events-links { display: flex; flex-wrap: wrap; gap: 8px; }
-    .home-events-links a {
-      padding: 9px 16px;
-      border: 1px solid #655638;
-      border-radius: 999px;
-      color: #e2c47f;
-      font-size: 12px;
-      font-weight: 700;
-      transition: background .2s, color .2s, border-color .2s;
-    }
-    .home-events-links a:hover { background: #d9b76d; border-color: #d9b76d; color: #101e35; }
-    .home-events-list { margin: 22px 0 0; padding: 0; list-style: none; }
-    .home-events-list li { display: flex; gap: 18px; padding: 16px 0; border-top: 1px solid rgba(255, 255, 255, .12); }
-    .home-events-list time {
-      flex: none; width: 56px; padding: 8px 0; border: 1px solid #655638; text-align: center;
-      color: #e2c47f; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
-    }
-    .home-events-list time strong { display: block; font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 500; letter-spacing: 0; color: #fff; }
-    .home-events-list h4 { margin: 2px 0 4px; color: #fff; font-size: 17px; }
-    .home-events-list p { margin: 0; color: #c0c8d4; font-size: 13px; }
-
-    .home-updates {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
-      margin-top: 20px;
-    }
-    .home-update {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      padding: 22px 24px;
-      border: 1px solid #2a3850;
-      background: rgba(255, 255, 255, .03);
-      color: #fff;
-      transition: border-color .2s, background .2s;
-    }
-    .home-update:hover { border-color: #d9b76d; background: rgba(217, 183, 109, .07); }
-    .home-update-label { color: #d9b76d; font-size: 10.5px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; }
-    .home-update strong { font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 500; line-height: 1.35; }
-    .home-update-more { margin-top: auto; padding-top: 6px; color: #e2c47f; font-size: 12px; font-weight: 700; }
-
-    @media (max-width: 860px) {
-      .home-news-grid, .home-updates { grid-template-columns: 1fr; }
-      .home-news-heading { flex-direction: column; align-items: flex-start; }
-    }
-    @media (max-width: 520px) {
-      .home-pub, .home-events { padding: 24px; }
-      .home-pub-top { flex-direction: column; gap: 6px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .home-pub { transition: none; }
-      .home-pub:hover { transform: none; }
-    }
-
-    /* ESCLD Search Hub */
-
-    .resource-hub {
-      padding: 76px 24px;
-      background: #080808;
-      color: #fff;
-      border-top: 1px solid #2a3850;
-      border-bottom: 1px solid #2a3850;
-    }
-
-    .resource-hub-inner {
-      max-width: 1000px;
-      margin: 0 auto;
-    }
-
-    .resource-hub-heading {
-      max-width: 700px;
-      margin-bottom: 28px;
-    }
-
-    .resource-hub-label {
-      color: #d9b76d;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-
-    .resource-hub-heading h2 {
-      margin: 12px 0;
-      color: #fff;
-      font-size: clamp(28px, 4vw, 40px);
-    }
-
-    .resource-hub-heading p {
-      color: #c0c8d4;
-      line-height: 1.8;
-    }
-
-    .resource-search-wrap {
-      position: relative;
-      display: block;
-      margin: 26px 0 16px;
-    }
-
-    #resourceSearch {
-      display: block;
-      width: 100%;
-      min-height: 56px;
-      padding: 15px 18px 15px 48px;
-      border: 1px solid #655638;
-      border-radius: 8px;
-      outline: none;
-      background: #0b1424;
-      color: #fff;
-      font: inherit;
-      font-size: 15px;
-    }
-
-    #resourceSearch::placeholder {
-      color: #a8afbb;
-    }
-
-    #resourceSearch:focus {
-      border-color: #d9b76d;
-      box-shadow: 0 0 0 3px #d9b76d22;
-    }
-
-    .resource-search-icon {
-      position: absolute;
-      top: 50%;
-      left: 17px;
-      transform: translateY(-50%);
-      color: #d9b76d;
-      font-size: 20px;
-      pointer-events: none;
-    }
-
-    .resource-filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 16px 0 12px;
-    }
-
-    .resource-filter {
-      border: 1px solid #46536a;
-      border-radius: 999px;
-      padding: 8px 13px;
-      background: transparent;
-      color: #d6dce5;
-      font: inherit;
-      font-size: 12px;
-      cursor: pointer;
-      transition: background .2s, color .2s, border-color .2s;
-    }
-
-    .resource-filter:hover,
-    .resource-filter.active {
-      border-color: #d9b76d;
-      background: #d9b76d;
-      color: #101e35;
-    }
-
-    .resource-filter:focus-visible {
-      outline: 2px solid #fff;
-      outline-offset: 3px;
-    }
-
-    .resource-status {
-      color: #aeb8c7;
-      font-size: 12px;
-      margin: 10px 0 22px;
-    }
-
-    #resourceResults {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-    }
-
-    .resource-card {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      min-height: 175px;
-      padding: 19px;
-      border: 1px solid #344158;
-      border-radius: 8px;
-      background: #142239;
-      color: #fff;
-      text-decoration: none;
-      transition: background .2s, border-color .2s, transform .2s;
-    }
-
-    .resource-card:hover {
-      background: #1a2b45;
-      border-color: #9b824e;
-      transform: translateY(-2px);
-    }
-
-    .resource-card:focus-visible {
-      outline: 2px solid #d9b76d;
-      outline-offset: 3px;
-    }
-
-    .resource-card[hidden] {
-      display: none !important;
-    }
-
-    .resource-card-top {
-      display: flex;
-      width: 100%;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 17px;
-    }
-
-    .resource-card-icon {
-      width: 35px;
-      height: 35px;
-      display: grid;
-      place-items: center;
-      border-radius: 7px;
-      background: #263650;
-      color: #e2c47f;
-      font-size: 18px;
-    }
-
-    .resource-type {
-      padding: 4px 8px;
-      border-radius: 999px;
-      background: #263650;
-      color: #e2c47f;
-      font-size: 9px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-    }
-
-    .resource-card strong {
-      color: #fff;
-      font-size: 15px;
-      line-height: 1.4;
-      margin-bottom: 7px;
-    }
-
-    .resource-card p {
-      color: #bdc6d3;
-      font-size: 12px;
-      line-height: 1.6;
-      margin: 0;
-    }
-
-    .resource-card .resource-open {
-      margin-top: auto;
-      padding-top: 16px;
-      color: #e2c47f;
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    .resource-empty {
-      display: none;
-      grid-column: 1 / -1;
-      padding: 25px;
-      border: 1px solid #344158;
-      border-radius: 8px;
-      color: #bdc6d3;
-      text-align: center;
-      line-height: 1.7;
-    }
-
-    .resource-empty strong {
-      display: block;
-      color: #fff;
-      margin-bottom: 5px;
-    }
-
-    @media (max-width: 800px) {
-      #resourceResults {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 700px) {
-      .directory-categories {
-        grid-template-columns: 1fr;
-      }
-
-      .directory-category {
-        min-height: 150px;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .directory-section {
-        padding: 54px 18px;
-      }
-
-      .resource-hub {
-        padding: 54px 18px;
-      }
-
-      #resourceResults {
-        grid-template-columns: 1fr;
-      }
-
-      .resource-card {
-        min-height: 150px;
-      }
-    }
-  </style>
+  <link rel="icon" href="/assets/img/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/pages/home.css">
 
   <!-- Sharing and search engines -->
   <link rel="canonical" href="https://escld.eu/fr/">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="European Student Council for Law and Diplomacy">
   <meta property="og:locale" content="fr_FR">
@@ -522,16 +22,16 @@
   <meta property="og:title" content="European Student Council for Law and Diplomacy">
   <meta property="og:description" content="L’European Student Council for Law and Diplomacy (ESCLD) encourage l’étude du droit, de la diplomatie, des relations internationales et des affaires européennes chez les étudiants et les jeunes.">
   <meta property="og:url" content="https://escld.eu/fr/">
-  <meta property="og:image" content="https://escld.eu/assets/og-image.png">
+  <meta property="og:image" content="https://escld.eu/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Logo et devise de l’ESCLD sur fond bleu nuit">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "European Student Council for Law and Diplomacy", "alternateName": "ESCLD", "url": "https://escld.eu/", "logo": "https://escld.eu/assets/apple-touch-icon.png", "email": "contact@escld.eu", "address": {"@type": "PostalAddress", "streetAddress": "8 rue Germaine Tillion", "postalCode": "14000", "addressLocality": "Caen", "addressCountry": "FR"}, "sameAs": ["https://www.linkedin.com/company/escld/", "https://instagram.com/escld.eu"]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "European Student Council for Law and Diplomacy", "alternateName": "ESCLD", "url": "https://escld.eu/", "logo": "https://escld.eu/assets/img/apple-touch-icon.png", "email": "contact@escld.eu", "address": {"@type": "PostalAddress", "streetAddress": "8 rue Germaine Tillion", "postalCode": "14000", "addressLocality": "Caen", "addressCountry": "FR"}, "sameAs": ["https://www.linkedin.com/company/escld/", "https://instagram.com/escld.eu"]}</script>
   <link rel="alternate" hreflang="en" href="https://escld.eu/">
   <link rel="alternate" hreflang="fr" href="https://escld.eu/fr/">
   <link rel="alternate" hreflang="x-default" href="https://escld.eu/">
-  <script src="/assets/lang.js" defer></script>
+  <script src="/assets/js/lang.js" defer></script>
 </head>
 
 <body>
@@ -542,37 +42,24 @@
   <!-- Header and navigation -->
   <header class="site-header">
     <div class="nav-wrap">
-
-      <a class="brand" href="index.html" aria-label="ESCLD, accueil">
-        <img
-          class="brand-mark"
-          src="/assets/logo-escld.svg"
-          alt="ESCLD"
-        >
+      <a class="brand" href="/fr/" aria-label="ESCLD, accueil">
+        <img class="brand-mark" src="/assets/img/logo-escld.svg" alt="ESCLD" width="46" height="46">
         <span>
           <span class="brand-name">European Student Council</span>
           <span class="brand-sub">for Law and Diplomacy</span>
         </span>
       </a>
-
-      <button class="menu-toggle"
-              aria-expanded="false"
-              aria-label="Ouvrir le menu">
-        Menu ☰
-      </button>
-
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le menu">Menu ☰</button>
       <nav class="main-nav" aria-label="Navigation principale">
-        <a href="index.html" aria-current="page">Accueil</a>
-        <a href="about.html">L’association</a>
-        <a href="councils.html">Nos conseils</a>
-        <a href="publications.html">Publications</a>
-        <a href="members/index.html">Membres</a>
-        <a href="#site-directory">Rechercher</a>
-        <a href="join.html">Nous rejoindre</a>
-        <a class="nav-cta" href="contact.html">Contact ↗</a>
+        <a href="/fr/" aria-current="page">Accueil</a>
+        <a href="/fr/about/">L’association</a>
+        <a href="/fr/councils/">Nos conseils</a>
+        <a href="/fr/publications/">Publications</a>
+        <a href="/fr/members/">Membres</a>
+        <a href="/fr/join/">Nous rejoindre</a>
+        <a class="nav-cta" href="/fr/contact/">Contact ↗</a>
         <div class="lang-switch" data-lang-switch role="group" aria-label="Langue"><a href="/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/fr/" hreflang="fr" lang="fr" aria-current="true" aria-label="Français">FR</a></div>
       </nav>
-
     </div>
   </header>
 
@@ -595,18 +82,18 @@
           </p>
 
           <div class="hero-actions">
-            <a class="button" href="about.html">
+            <a class="button" href="/fr/about/">
               Découvrir l’ESCLD <span>↗</span>
             </a>
 
-            <a class="button button-outline" href="join.html">
+            <a class="button button-outline" href="/fr/join/">
               Participer à l’initiative
             </a>
           </div>
         </div>
 
         <div class="hero-seal hero-seal--logo">
-          <img class="hero-logo" src="/assets/logo-escld.svg" alt="Emblème de l’ESCLD : une colonne au cœur d’une couronne de laurier" width="300" height="300">
+          <img class="hero-logo" src="/assets/img/logo-escld.svg" alt="Emblème de l’ESCLD : une colonne au cœur d’une couronne de laurier" width="300" height="300">
         </div>
 
       </div>
@@ -625,7 +112,7 @@
             L’association s’organise autour de plusieurs conseils, qui supervisent chacun différents départements. Chaque département peut comprendre des comités consacrés à des domaines précis, permanents ou indépendants.
           </p>
 
-          <a class="text-link" href="about.html">
+          <a class="text-link" href="/fr/about/">
             En savoir plus sur notre mission ↗
           </a>
         </div>
@@ -696,7 +183,7 @@
             L’ESCLD construit une structure étudiante organisée autour de conseils thématiques et du travail collaboratif. Ses activités peuvent comprendre des publications, des débats, des rencontres et des projets de coopération universitaire.
           </p>
 
-          <a class="text-link" href="councils.html">
+          <a class="text-link" href="/fr/councils/">
             Découvrir nos conseils thématiques ↗
           </a>
         </div>
@@ -710,7 +197,7 @@
             </div>
 
             <div class="stat">
-              <strong>03</strong>
+              <strong>04</strong>
               <span>Membres représentants</span>
             </div>
 
@@ -723,7 +210,7 @@
 
           <div style="margin-top:28px" class="notice">
             Les adhésions pour le mandat 2026–2027 sont ouvertes.
-            <a href="join.html">Rejoindre l’ESCLD</a> ou écrivez-nous à
+            <a href="/fr/join/">Rejoindre l’ESCLD</a> ou écrivez-nous à
             <a href="mailto:contact@escld.eu">contact@escld.eu</a>.
           </div>
         </div>
@@ -742,7 +229,7 @@
 
           <span>Étudiants, jeunes chercheurs et partenaires universitaires</span>
 
-          <a class="text-link" href="join.html">
+          <a class="text-link" href="/fr/join/">
             Découvrir comment s’engager ↗
           </a>
         </div>
@@ -758,7 +245,7 @@
             <div class="directory-label">Les dernières nouvelles de l’ESCLD</div>
             <h2>Actualités, publications et événements.</h2>
           </div>
-          <a class="home-news-all" href="publications.html">Toutes les publications ↗</a>
+          <a class="home-news-all" href="/fr/publications/">Toutes les publications ↗</a>
         </div>
 
         <div class="home-news-grid">
@@ -804,17 +291,17 @@
         </div>
 
         <div class="home-updates">
-          <a class="home-update" href="join.html">
+          <a class="home-update" href="/fr/join/">
             <span class="home-update-label">Adhésion</span>
             <strong>Les adhésions 2026–2027 sont ouvertes</strong>
             <span class="home-update-more">Nous rejoindre ↗</span>
           </a>
-          <a class="home-update" href="councils.html">
+          <a class="home-update" href="/fr/councils/">
             <span class="home-update-label">Conseils</span>
             <strong>Sept conseils thématiques à découvrir</strong>
             <span class="home-update-more">Découvrir les conseils ↗</span>
           </a>
-          <a class="home-update" href="members/index.html">
+          <a class="home-update" href="/fr/members/">
             <span class="home-update-label">Membres</span>
             <strong>Rencontrez nos membres représentants</strong>
             <span class="home-update-more">Voir l’annuaire ↗</span>
@@ -904,7 +391,7 @@
           <a class="resource-card"
              data-resource-type="page"
              data-search="accueil page d’accueil mission présentation association home homepage mission overview association accueil"
-             href="index.html">
+             href="/fr/">
 
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">⌂</span>
@@ -919,7 +406,7 @@
           <a class="resource-card"
              data-resource-type="page"
              data-search="association à propos mission histoire organisation gouvernance institution about association mission history organisation governance institution"
-             href="about.html">
+             href="/fr/about/">
 
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">◎</span>
@@ -934,7 +421,7 @@
           <a class="resource-card"
              data-resource-type="page"
              data-search="conseils annuaire départements comités organisation councils directory departments committees organisation"
-             href="councils.html">
+             href="/fr/councils/">
 
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">⌘</span>
@@ -951,7 +438,7 @@
           <a class="resource-card"
              data-resource-type="council"
              data-search="justice contentieux tribunaux procédure litiges action en justice recours justice litigation courts legal proceedings disputes legal action contentieux action en justice"
-             href="justice-litigation-council.html">
+             href="/fr/councils/justice-litigation/">
 
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">§</span>
@@ -968,7 +455,7 @@
           <a class="resource-card"
              data-resource-type="council"
              data-search="conseil droit constitutionnel théorie du droit droit public contrôle de constitutionnalité philosophie du droit constitutional law and legal theory council public law constitutional law constitutional review legal theory philosophy of law"
-             href="constitutional-law-legal-theory-council.html">
+             href="/fr/councils/constitutional-law/">
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">I</span>
               <span class="resource-type">Conseil</span>
@@ -981,7 +468,7 @@
           <a class="resource-card"
              data-resource-type="council"
              data-search="conseil droits de l’homme libertés fondamentales droits fondamentaux convention européenne des droits de l’homme cedh droit international humanitaire protection des minorités human rights and fundamental freedoms council fundamental rights fundamental freedoms european convention on human rights international humanitarian law minority protection"
-             href="human-rights-fundamental-freedoms-council.html">
+             href="/fr/councils/human-rights/">
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">II</span>
               <span class="resource-type">Conseil</span>
@@ -994,7 +481,7 @@
           <a class="resource-card"
              data-resource-type="council"
              data-search="conseil institutions gouvernance européennes affaires européennes droit de l’union européenne politiques européennes conseil de l’europe european institutions and governance council european affairs european union law european institutions european policies the council of europe"
-             href="european-institutions-governance-council.html">
+             href="/fr/councils/european-institutions/">
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">III</span>
               <span class="resource-type">Conseil</span>
@@ -1007,7 +494,7 @@
           <a class="resource-card"
              data-resource-type="council"
              data-search="conseil relations internationales diplomatie pratique diplomatique organisations internationales politique étrangère paix sécurité international relations and diplomacy council international relations diplomatic practice international organisations foreign policy peace and security"
-             href="international-relations-diplomacy-council.html">
+             href="/fr/councils/international-relations/">
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">IV</span>
               <span class="resource-type">Conseil</span>
@@ -1020,7 +507,7 @@
           <a class="resource-card"
              data-resource-type="council"
              data-search="conseil droit du climat environnement droit international du climat droit européen de l’environnement contentieux climatique droits environnementaux climate and environmental law council climate law international climate law european environmental law climate litigation environmental rights"
-             href="climate-environmental-law-council.html">
+             href="/fr/councils/climate-environmental-law/">
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">V</span>
               <span class="resource-type">Conseil</span>
@@ -1033,7 +520,7 @@
           <a class="resource-card"
              data-resource-type="council"
              data-search="conseil représentation étudiants droit diplomatie représentation des membres réseau international coopération étudiante dialogue échanges global law and diplomacy students representation council representation member representation international network student cooperation dialogue and exchange"
-             href="students-representation-council.html">
+             href="/fr/councils/students-representation/">
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">VI</span>
               <span class="resource-type">Conseil</span>
@@ -1048,7 +535,7 @@
           <a class="resource-card"
              data-resource-type="publication"
              data-search="publications articles recherche analyses travaux doctrine juridique publications articles research analysis papers legal scholarship travaux"
-             href="publications.html">
+             href="/fr/publications/">
 
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">▤</span>
@@ -1067,7 +554,7 @@
           <a class="resource-card"
              data-resource-type="member"
              data-search="membres personnes représentants direction profils président annuaire members people representatives leadership profiles president annuaire"
-             href="members/index.html">
+             href="/fr/members/">
 
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">♙</span>
@@ -1086,7 +573,7 @@
           <a class="resource-card"
              data-resource-type="member"
              data-search="Alvin N président fondateur droit constitutionnel théorie du droit directeur de conseil Alvin N founding president constitutional law legal theory council director"
-             href="members/president.html">
+             href="/fr/members/president.html">
 
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">♔</span>
@@ -1100,12 +587,31 @@
             <span class="resource-open">Voir le profil ↗</span>
           </a>
 
+          <!-- Vice-President profile -->
+
+          <a class="resource-card"
+             data-resource-type="member"
+             data-search="Célia L vice-présidente bureau exécutif Célia L vice president vice-president executive board"
+             href="/fr/members/vice-president.html">
+
+            <div class="resource-card-top">
+              <span class="resource-card-icon" aria-hidden="true">♕</span>
+              <span class="resource-type">Profil de membre</span>
+            </div>
+
+            <strong>Vice-présidente</strong>
+            <p>
+              Accédez à la page de profil officielle de la vice-présidente.
+            </p>
+            <span class="resource-open">Voir le profil ↗</span>
+          </a>
+
           <!-- Membership -->
 
           <a class="resource-card"
              data-resource-type="page"
              data-search="adhésion adhérer participer devenir membre engagement rejoindre join membership participate become member involvement adhésion"
-             href="join.html">
+             href="/fr/join/">
 
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">＋</span>
@@ -1124,7 +630,7 @@
           <a class="resource-card"
              data-resource-type="page"
              data-search="contact e-mail message questions écrire nous joindre contact email message questions get in touch"
-             href="contact.html">
+             href="/fr/contact/">
 
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">✉</span>
@@ -1141,7 +647,7 @@
           <a class="resource-card"
              data-resource-type="page"
              data-search="mentions légales confidentialité données personnelles informations légales legal notice privacy legal information mentions légales"
-             href="legal.html">
+             href="/fr/legal/">
 
             <div class="resource-card-top">
               <span class="resource-card-icon" aria-hidden="true">⚖</span>
@@ -1174,183 +680,54 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="footer-inner">
-
       <div class="footer-grid">
-
-        <!-- Association -->
         <div>
-          <a class="brand" href="index.html">
-            <img
-              class="brand-mark"
-              src="/assets/logo-escld.svg"
-              alt="ESCLD"
-            >
-
+          <a class="brand" href="/fr/">
+            <img class="brand-mark" src="/assets/img/logo-escld.svg" alt="ESCLD" width="46" height="46">
             <span>
               <span class="brand-name">European Student Council</span>
               <span class="brand-sub">for Law and Diplomacy</span>
             </span>
           </a>
-
-          <p>
-            Une association étudiante qui promeut l’étude et la compréhension du droit, de la diplomatie, des relations internationales et des affaires européennes.
-          </p>
+          <p>Une association étudiante qui promeut l’étude et la compréhension du droit, de la diplomatie, des relations internationales et des affaires européennes.</p>
         </div>
-
-        <!-- Navigation -->
         <div>
           <h3>Explorer</h3>
-
           <div class="footer-links">
-            <a href="about.html">L’association</a>
-            <a href="councils.html">Nos conseils</a>
-            <a href="justice-litigation-council.html">Conseil de la justice et du contentieux</a>
-            <a href="publications.html">Publications</a>
-            <a href="members/index.html">Membres représentants</a>
-            <a href="#site-directory">Rechercher sur le site</a>
-            <a href="join.html">Nous rejoindre</a>
+            <a href="/fr/about/">L’association</a>
+            <a href="/fr/councils/">Nos conseils</a>
+            <a href="/fr/publications/">Publications</a>
+            <a href="/fr/members/">Membres représentants</a>
+            <a href="/fr/join/">Nous rejoindre</a>
+            <a href="/fr/#site-directory">Rechercher sur le site</a>
           </div>
         </div>
-
-        <!-- Social media -->
         <div>
           <h3>Nous suivre</h3>
-
           <div class="footer-links">
-            <a
-              href="https://www.linkedin.com/company/escld/home"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              LinkedIn
-            </a>
-
-            <a
-              href="https://instagram.com/escld.eu"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Instagram
-            </a>
+            <a href="https://www.linkedin.com/company/escld/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/escld.eu/" target="_blank" rel="noopener noreferrer">Instagram</a>
           </div>
         </div>
-
-        <!-- Contact -->
         <div>
           <h3>Nous contacter</h3>
-
           <div class="footer-links">
-            <a href="mailto:contact@escld.eu">
-              contact@escld.eu
-            </a>
-
-            <a href="contact.html">Formulaire de contact</a>
-            <a href="legal.html">Mentions légales</a>
+            <a href="mailto:contact@escld.eu">contact@escld.eu</a>
+            <a href="/fr/contact/">Formulaire de contact</a>
+            <a href="/fr/legal/">Mentions légales</a>
           </div>
         </div>
-
       </div>
-
-      <!-- Bottom bar -->
       <div class="footer-bottom">
-        <span>
-          © <span data-year></span>
-          European Student Council for Law and Diplomacy
-        </span>
-
-        <span lang="fr">
-          Du droit naissent les voix qui rapprochent les nations
-        </span>
+        <span>© <span data-year></span> European Student Council for Law and Diplomacy</span>
+        <span lang="fr">Du droit naissent les voix qui rapprochent les nations</span>
       </div>
-
     </div>
   </footer>
 
-  <script src="/assets/script.js"></script>
-
   <!-- ESCLD Search Hub functionality -->
-  <script>
-    (() => {
-      const input = document.getElementById("resourceSearch");
+  <script src="/assets/js/home-search.js" defer></script>
 
-      const cards = [
-        ...document.querySelectorAll(".resource-card")
-      ];
-
-      const buttons = [
-        ...document.querySelectorAll(".resource-filter")
-      ];
-
-      const empty = document.getElementById("resourceEmpty");
-      const status = document.getElementById("resourceStatus");
-
-      if (!input || !cards.length) return;
-
-      let activeFilter = "all";
-
-      function normalize(value) {
-        return value
-          .normalize("NFD")
-          .replace(/[\u0300-\u036f]/g, "")
-          .toLowerCase()
-          .trim();
-      }
-
-      function updateResources() {
-        const query = normalize(input.value);
-        let visible = 0;
-
-        cards.forEach(card => {
-          const haystack = normalize([
-            card.innerText,
-            card.dataset.search || "",
-            card.getAttribute("href") || ""
-          ].join(" "));
-
-          const typeMatches =
-            activeFilter === "all" ||
-            card.dataset.resourceType === activeFilter;
-
-          const textMatches =
-            !query || haystack.includes(query);
-
-          const show = typeMatches && textMatches;
-
-          card.hidden = !show;
-
-          if (show) visible++;
-        });
-
-        empty.style.display = visible ? "none" : "block";
-
-        status.textContent =
-          `${visible} ressource${visible === 1 ? "" : "s"} trouvée${visible === 1 ? "" : "s"}`;
-      }
-
-      input.addEventListener("input", updateResources);
-
-      buttons.forEach(button => {
-        button.addEventListener("click", () => {
-          activeFilter = button.dataset.resourceFilter;
-
-          buttons.forEach(item => {
-            const selected = item === button;
-
-            item.classList.toggle("active", selected);
-
-            item.setAttribute(
-              "aria-pressed",
-              String(selected)
-            );
-          });
-
-          updateResources();
-        });
-      });
-
-      updateResources();
-    })();
-  </script>
-
+  <script src="/assets/js/main.js" defer></script>
 </body>
 </html>

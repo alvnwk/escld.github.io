@@ -6,155 +6,56 @@
   <meta name="theme-color" content="#101e35">
   <meta name="description" content="Réflexion de droit constitutionnel sur la Nation, le peuple souverain, la nationalité et l'appartenance politique.">
   <title>L’identité du souverain en droit constitutionnel français : réflexions sur les frontières de la citoyenneté.</title>
-  <link rel="stylesheet" href="/assets/fonts.css">
-  <style>
-    :root{--navy:#192940;--navy2:#1a2e4b;--gold:#c9a96e;--gold-light:#ead9b8;--ink:#202b3b;--muted:#647184;--paper:#f7f6f2;--white:#fff;--line:#e4e2dc;--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--paper);line-height:1.7}a{color:inherit;text-decoration:none}a:hover{color:var(--gold)}
-    .topline{height:5px;background:linear-gradient(90deg,var(--gold),#eadbb8,var(--gold))}
-    .site-header{background:rgba(16,30,53,.98);color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,255,255,.12)}
-    .nav-wrap{max-width:var(--max);margin:auto;padding:0 24px;min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:28px}
-    .brand{display:flex;align-items:center;gap:13px;min-width:230px}.brand-mark{width:46px;height:46px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold-light);font-family:'Playfair Display',serif;font-size:17px;position:relative}
-    .brand-mark:after{content:'';position:absolute;inset:4px;border:1px solid rgba(201,169,110,.42)}.brand-name{font-family:'Playfair Display',serif;font-size:17px;line-height:1.1}.brand-sub{font-size:9px;text-transform:uppercase;letter-spacing:2px;color:var(--gold-light);display:block;margin-top:6px}
-    .main-nav{display:flex;align-items:center;gap:21px;font-size:12px;font-weight:600}.main-nav a{color:#e7eaf0;white-space:nowrap}.main-nav a:hover{color:var(--gold-light)}.nav-cta{border:1px solid var(--gold);padding:10px 14px;color:var(--gold-light)!important}
-    .menu-toggle{display:none;background:none;border:1px solid rgba(255,255,255,.35);color:white;padding:8px 11px;font:inherit}
-    .page-hero{background:var(--navy);color:white;padding:76px 24px 78px;position:relative;overflow:hidden}.page-hero:before{content:'';position:absolute;width:540px;height:540px;border:1px solid rgba(201,169,110,.18);border-radius:50%;right:-130px;top:-230px;box-shadow:0 0 0 48px rgba(201,169,110,.025),0 0 0 96px rgba(201,169,110,.025)}
-    .page-hero-inner{max-width:var(--max);margin:auto;position:relative;z-index:1}.breadcrumb{font-size:11px;letter-spacing:.7px;color:var(--gold-light)}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:2.5px;font-weight:700;color:var(--gold);display:flex;align-items:center;gap:12px;margin-top:26px}.eyebrow:before{content:'';height:1px;width:34px;background:var(--gold)}
-    h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;line-height:1.2}h1{font-size:clamp(39px,5.1vw,66px);letter-spacing:-1.4px;max-width:900px;margin:20px 0 18px}h1 em{font-style:normal;color:var(--gold-light)}.deck{max-width:760px;color:#d5dce7;font-size:17px;line-height:1.8;margin:0}
-    .meta{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:30px;color:#c4ccda;font-size:11px;letter-spacing:.7px;text-transform:uppercase}.meta span{display:flex;align-items:center;gap:8px}.meta i{display:inline-block;width:18px;height:1px;background:var(--gold)}
-    .article-layout{max-width:var(--max);margin:auto;padding:68px 24px 90px;display:grid;grid-template-columns:minmax(0,760px) 250px;gap:70px;align-items:start}
-    article{min-width:0}.lead{font-family:'Playfair Display',serif;font-size:23px;line-height:1.55;color:var(--navy);border-left:3px solid var(--gold);padding:5px 0 5px 25px;margin:0 0 38px}
-    article p{font-size:15px;color:#465366;margin:0 0 20px}article h2{font-size:34px;color:var(--navy);margin:58px 0 22px;padding-top:18px;border-top:1px solid var(--line)}article h3{font-size:24px;color:var(--navy);margin:34px 0 14px}article blockquote{margin:26px 0;padding:22px 26px;background:#efeee8;border-left:3px solid var(--gold);font-family:'Playfair Display',serif;font-size:21px;line-height:1.5;color:var(--navy)}article blockquote cite{display:block;font:600 10px 'DM Sans',sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin-top:13px}
-    .side{position:sticky;top:112px}.side-card{border:1px solid var(--line);background:#fff;padding:22px}.side-label,.small-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#94733e;font-weight:700}.side-card h3{font-size:22px;color:var(--navy);margin:12px 0}.toc{display:grid;gap:12px;margin-top:17px}.toc a{font-size:12px;color:#586477;border-bottom:1px solid var(--line);padding-bottom:10px}.toc a:hover{color:#94733e}.side-note{font-size:12px;color:var(--muted);margin-top:22px;line-height:1.7}
-    .concept-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0}.concept{padding:22px;background:#fff;border:1px solid var(--line);border-top:2px solid var(--gold)}.concept strong{display:block;font-family:'Playfair Display',serif;font-size:22px;color:var(--navy);margin-bottom:8px}.concept p{font-size:13px;margin:0}
-    .example{margin:28px 0;background:var(--navy);color:#fff;padding:28px}.example .small-label{color:var(--gold-light)}.example h3{color:#fff;margin:10px 0 16px}.example p{color:#d6dce5;font-size:14px;margin:0}
-    .legal-note{padding:20px 22px;border:1px solid #e5dcc9;background:#f0ede4;color:#5f5a50;font-size:13px;margin:28px 0}.legal-note strong{color:var(--navy)}
-    .conclusion{margin-top:48px;padding:30px;background:#efeee8;border-left:3px solid var(--gold)}.conclusion h2{border:0;padding:0;margin:0 0 15px;font-size:29px}.conclusion p{margin-bottom:0}
-    .references{margin-top:42px;padding-top:25px;border-top:1px solid var(--line)}.references h3{font:700 11px 'DM Sans',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#94733e;margin:0 0 15px}.references ol{padding-left:19px;margin:0;color:var(--muted);font-size:12px}.references li{margin:0 0 9px}.references a{text-decoration:underline;text-decoration-color:#c9a96e;text-underline-offset:3px}
-    .footer{background:#0b1628;color:#e4e8ef;padding:45px 24px 22px}.footer-inner{max-width:var(--max);margin:auto}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:45px;padding-bottom:34px}.footer p{font-size:13px;color:#b5becc;max-width:370px}.footer h3{font:700 11px 'DM Sans',sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold-light);margin:0 0 15px}.footer-links{display:grid;gap:9px;font-size:12px;color:#d5dbe4}.footer-bottom{border-top:1px solid rgba(255,255,255,.13);padding-top:18px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:11px;color:#9faabd}
-    @media(max-width:900px){.article-layout{grid-template-columns:minmax(0,1fr) 220px;gap:35px}.main-nav{gap:12px;font-size:11px}.brand{min-width:190px}}
-    @media(max-width:760px){.nav-wrap{min-height:73px;flex-wrap:wrap;padding:12px 18px}.brand{min-width:0}.brand-mark{width:41px;height:41px}.menu-toggle{display:block}.main-nav{display:none;width:100%;flex-direction:column;align-items:stretch;padding:8px 0 13px;gap:0}.main-nav.is-open{display:flex}.main-nav a{padding:12px 4px;border-top:1px solid rgba(255,255,255,.1);font-size:13px}.nav-cta{margin-top:8px;text-align:center}.page-hero{padding:54px 21px}.article-layout{display:block;padding:48px 21px 65px}.side{position:static;margin-bottom:38px}.side-card{padding:18px}.toc{grid-template-columns:1fr 1fr}.lead{font-size:20px}.concept-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr;gap:25px}article h2{font-size:29px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  
-    .author-signature {
-      max-width: 1100px;
-      margin: 2.5rem auto 3rem;
-      padding: 1.35rem 1.6rem;
-      border: 1px solid rgba(197, 158, 87, .38);
-      border-left: 3px solid var(--gold, #c59e57);
-      border-radius: 8px;
-      background: rgba(255, 255, 255, .035);
-    }
-    .author-signature .signature-kicker {
-      margin: 0 0 .55rem;
-      color: var(--gold, #c59e57);
-      font-size: .72rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-    }
-    .author-signature .signature-name {
-      margin: 0;
-      color: inherit;
-      font-size: 1.08rem;
-      font-weight: 700;
-    }
-    .author-signature .signature-role {
-      margin: .2rem 0 .7rem;
-      opacity: .78;
-      font-size: .9rem;
-    }
-    .author-signature .signature-context {
-      margin: 0 0 .85rem;
-      max-width: 760px;
-      font-size: .88rem;
-      line-height: 1.65;
-    }
-    .author-signature .signature-profile,
-    .version-link {
-      color: var(--gold, #c59e57);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-    .author-signature .signature-profile {
-      font-size: .86rem;
-      font-weight: 700;
-    }
-    .version-link {
-      margin-left: .35rem;
-    }
-    @media (max-width: 700px) {
-      .author-signature {
-        margin: 2rem 1rem;
-        padding: 1.1rem 1.2rem;
-      }
-      .version-link {
-        margin-left: 0;
-      }
-    }
-
-  </style>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/pages/article.css">
 
   <!-- Sharing and search engines -->
   <link rel="canonical" href="https://escld.eu/publications/art-cn01-000001-fr.html">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="European Student Council for Law and Diplomacy">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:title" content="L’identité du souverain en droit constitutionnel français : réflexions sur les frontières de la citoyenneté. | ESCLD">
   <meta property="og:description" content="Réflexion de droit constitutionnel sur la Nation, le peuple souverain, la nationalité et l'appartenance politique.">
   <meta property="og:url" content="https://escld.eu/publications/art-cn01-000001-fr.html">
-  <meta property="og:image" content="https://escld.eu/assets/og-image.png">
+  <meta property="og:image" content="https://escld.eu/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="ESCLD logo and motto on a navy background">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "L’identité du souverain en droit constitutionnel français : réflexions sur les frontières de la citoyenneté", "inLanguage": "fr", "about": "Constitutional law", "isPartOf": {"@type": "CreativeWorkSeries", "name": "ESCLD Publications"}, "publisher": {"@type": "Organization", "name": "European Student Council for Law and Diplomacy", "url": "https://escld.eu/", "logo": {"@type": "ImageObject", "url": "https://escld.eu/assets/apple-touch-icon.png"}}, "url": "https://escld.eu/publications/art-cn01-000001-fr.html", "image": "https://escld.eu/assets/og-image.png"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "L’identité du souverain en droit constitutionnel français : réflexions sur les frontières de la citoyenneté", "inLanguage": "fr", "about": "Constitutional law", "isPartOf": {"@type": "CreativeWorkSeries", "name": "ESCLD Publications"}, "publisher": {"@type": "Organization", "name": "European Student Council for Law and Diplomacy", "url": "https://escld.eu/", "logo": {"@type": "ImageObject", "url": "https://escld.eu/assets/img/apple-touch-icon.png"}}, "url": "https://escld.eu/publications/art-cn01-000001-fr.html", "image": "https://escld.eu/assets/img/og-image.png"}</script>
 </head>
 <body>
  <header class="site-header">
     <div class="nav-wrap">
-
-      <a class="brand" href="/fr/index.html" aria-label="ESCLD, accueil">
-        <img
-          class="brand-mark"
-          src="/assets/logo-escld.svg"
-          alt="ESCLD"
-        >
+      <a class="brand" href="/fr/" aria-label="ESCLD, accueil">
+        <img class="brand-mark" src="/assets/img/logo-escld.svg" alt="ESCLD" width="46" height="46">
         <span>
           <span class="brand-name">European Student Council</span>
           <span class="brand-sub">for Law and Diplomacy</span>
         </span>
       </a>
-
-      <button class="menu-toggle"
-              aria-expanded="false"
-              aria-label="Ouvrir le menu">
-        Menu ☰
-      </button>
-
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le menu">Menu ☰</button>
       <nav class="main-nav" aria-label="Navigation principale">
-        <a href="/fr/index.html">Accueil</a>
-        <a href="/fr/about.html">L’association</a>
-        <a href="/fr/councils.html">Nos conseils</a>
-        <a href="/fr/publications.html" aria-current="page">Publications</a>
-        <a href="/fr/members/index.html">Membres</a>
-        <a href="/fr/#site-directory">Rechercher</a>
-        <a href="/fr/join.html">Nous rejoindre</a>
-        <a class="nav-cta" href="/fr/contact.html">Contact ↗</a>
+        <a href="/fr/">Accueil</a>
+        <a href="/fr/about/">L’association</a>
+        <a href="/fr/councils/">Nos conseils</a>
+        <a href="/fr/publications/" aria-current="page">Publications</a>
+        <a href="/fr/members/">Membres</a>
+        <a href="/fr/join/">Nous rejoindre</a>
+        <a class="nav-cta" href="/fr/contact/">Contact ↗</a>
       </nav>
-
     </div>
   </header>
-
 
   <main>
     <section class="page-hero">
       <div class="page-hero-inner">
-        <div class="breadcrumb"><a href="/fr/">Accueil</a> &nbsp; / &nbsp; <a href="/fr/publications.html">Publications</a> &nbsp; / &nbsp; Droit constitutionnel et Théorie du Droit</div>
+        <div class="breadcrumb"><a href="/fr/">Accueil</a> &nbsp; / &nbsp; <a href="/fr/publications/">Publications</a> &nbsp; / &nbsp; Droit constitutionnel et Théorie du Droit</div>
         <div class="eyebrow">Conseil du Droit Constitutionnel et de la Théorie du Droit</div>
         <h1>L’identité du souverain en droit constitutionnel français&nbsp;:<em> réflexions sur les frontières de la citoyenneté.</em></h1>
         <p class="deck">Réflexions sur la nationalité, l'appartenance politique et les fondements de la souveraineté en droit constitutionnel français.</p>
-        <div class="meta"><span><i></i>Aucune IA n'a été utilisée pour la rédaction en concordance avec notre politique. <a class="version-link" href="/fr/publications.html?council=constitutional-law">Lire cet article dans une autre version</a></span></div>
+        <div class="meta"><span><i></i>Aucune IA n'a été utilisée pour la rédaction en concordance avec notre politique. <a class="version-link" href="/fr/publications/?council=constitutional-law">Lire cet article dans une autre version</a></span></div>
       </div>
     </section>
 
@@ -342,7 +243,6 @@
     </div>
   </main>
 
-
   <section class="author-signature" aria-label="Signature de l'auteur">
     <p class="signature-kicker">À propos de l'auteur</p>
     <p class="signature-name">Alvin N.</p>
@@ -353,102 +253,50 @@
 
    <footer class="footer">
     <div class="footer-inner">
-
       <div class="footer-grid">
-
-        <!-- Association -->
         <div>
-          <a class="brand" href="/fr/index.html">
-            <img
-              class="brand-mark"
-              src="/assets/logo-escld.svg"
-              alt="ESCLD"
-            >
-
+          <a class="brand" href="/fr/">
+            <img class="brand-mark" src="/assets/img/logo-escld.svg" alt="ESCLD" width="46" height="46">
             <span>
               <span class="brand-name">European Student Council</span>
               <span class="brand-sub">for Law and Diplomacy</span>
             </span>
           </a>
-
-          <p>
-            Une association étudiante qui promeut l’étude et la compréhension du droit, de la diplomatie, des relations internationales et des affaires européennes.
-          </p>
+          <p>Une association étudiante qui promeut l’étude et la compréhension du droit, de la diplomatie, des relations internationales et des affaires européennes.</p>
         </div>
-
-        <!-- Navigation -->
         <div>
           <h3>Explorer</h3>
-
           <div class="footer-links">
-            <a href="/fr/about.html">L’association</a>
-            <a href="/fr/councils.html">Nos conseils</a>
-            <a href="/fr/justice-litigation-council.html">Conseil de la justice et du contentieux</a>
-            <a href="/fr/publications.html">Publications</a>
-            <a href="/fr/members/index.html">Membres représentants</a>
-            <a href="#site-directory">Rechercher sur le site</a>
-            <a href="/fr/join.html">Nous rejoindre</a>
+            <a href="/fr/about/">L’association</a>
+            <a href="/fr/councils/">Nos conseils</a>
+            <a href="/fr/publications/">Publications</a>
+            <a href="/fr/members/">Membres représentants</a>
+            <a href="/fr/join/">Nous rejoindre</a>
+            <a href="/fr/#site-directory">Rechercher sur le site</a>
           </div>
         </div>
-
-        <!-- Social media -->
         <div>
           <h3>Nous suivre</h3>
-
           <div class="footer-links">
-            <a
-              href="https://www.linkedin.com/company/escld/home"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              LinkedIn
-            </a>
-
-            <a
-              href="https://instagram.com/escld.eu"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Instagram
-            </a>
+            <a href="https://www.linkedin.com/company/escld/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/escld.eu/" target="_blank" rel="noopener noreferrer">Instagram</a>
           </div>
         </div>
-
-        <!-- Contact -->
         <div>
           <h3>Nous contacter</h3>
-
           <div class="footer-links">
-            <a href="mailto:contact@escld.eu">
-              contact@escld.eu
-            </a>
-
-            <a href="/fr/contact.html">Formulaire de contact</a>
-            <a href="/fr/legal.html">Mentions légales</a>
+            <a href="mailto:contact@escld.eu">contact@escld.eu</a>
+            <a href="/fr/contact/">Formulaire de contact</a>
+            <a href="/fr/legal/">Mentions légales</a>
           </div>
         </div>
-
       </div>
-
-      <!-- Bottom bar -->
       <div class="footer-bottom">
-        <span>
-          © <span data-year></span>
-          European Student Council for Law and Diplomacy
-        </span>
-
-        <span>
-          Du droit naissent les voix qui rapprochent les nations
-        </span>
+        <span>© <span data-year></span> European Student Council for Law and Diplomacy</span>
+        <span lang="fr">Du droit naissent les voix qui rapprochent les nations</span>
       </div>
-
     </div>
   </footer>
-  <script>
-    const toggle=document.querySelector('.menu-toggle');
-    const nav=document.querySelector('.main-nav');
-    toggle.addEventListener('click',()=>{const open=nav.classList.toggle('is-open');toggle.setAttribute('aria-expanded',String(open));});
-    document.getElementById('year').textContent=new Date().getFullYear();
-  </script>
+  <script src="/assets/js/main.js" defer></script>
 </body>
 </html>
