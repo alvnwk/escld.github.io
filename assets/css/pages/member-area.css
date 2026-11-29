@@ -1,0 +1,85 @@
+/* Member area */
+.area-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.area-card {
+  display: flex;
+  flex-direction: column;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  background: #fff;
+}
+.area-card-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(201, 169, 110, .65);
+  border-radius: 50%;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  color: #8a6a2f;
+}
+.area-card h3 { margin: 16px 0 8px; font-size: 22px; color: var(--navy); }
+.area-card p { margin: 0; font-size: 14px; color: var(--muted); }
+.area-card .text-link { margin-top: auto; padding-top: 20px; align-self: flex-start; }
+.area-card-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: auto; padding-top: 20px; }
+
+/* Executive Board workspace */
+.workspace {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  overflow: hidden;
+  padding: 44px;
+  background: var(--navy);
+  color: #fff;
+}
+.workspace::before {
+  content: "";
+  position: absolute;
+  left: -140px;
+  bottom: -220px;
+  width: 380px;
+  height: 380px;
+  border: 1px solid rgba(201, 169, 110, .22);
+  border-radius: 50%;
+}
+.workspace > * { position: relative; }
+.workspace-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px;
+  border: 1px solid rgba(201, 169, 110, .6);
+  border-radius: 999px;
+  color: var(--gold-light);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+.workspace h2 { margin: 18px 0 12px; color: #fff; font-size: clamp(28px, 3.4vw, 38px); }
+.workspace p { margin: 0; color: #c4ccda; }
+.workspace-access {
+  padding: 26px;
+  border: 1px solid rgba(255, 255, 255, .14);
+  background: rgba(255, 255, 255, .04);
+}
+.workspace-access strong { display: block; margin-bottom: 8px; color: #fff; font-size: 15px; }
+.workspace-access p { font-size: 13px; }
+.workspace-access .button { margin-top: 20px; }
+.workspace-note { margin-top: 14px !important; font-size: 12px !important; color: #9faabd !important; }
+
+@media (max-width: 900px) {
+  .area-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .workspace { grid-template-columns: 1fr; padding: 32px 26px; gap: 26px; }
+}
+@media (max-width: 600px) {
+  .area-grid { grid-template-columns: 1fr; }
+}
