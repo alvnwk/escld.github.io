@@ -611,9 +611,7 @@ article blockquote cite, .references h3 { font-size: 14.5px; letter-spacing: 0; 
 .resource-card[data-resource-type="member"] { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4.5 20.5c.6-4 3.6-6 7.5-6s6.9 2 7.5 6'/%3E%3C/svg%3E"); }
 .resource-card[data-resource-type="publication"] { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6.5C10 5 7 4.5 3 4.5v13c4 0 7 .5 9 2 2-1.5 5-2 9-2v-13c-4 0-7 .5-9 2zM12 6.5v13'/%3E%3C/svg%3E"); }
 
-/* ---------- Consilium: button in the top bar; in the menu on phones ---------- */
-.utility-inner .consilium-link { padding: 4px 11px; border: 1px solid var(--gold); color: #fff; font-weight: 600; }
-.utility-inner .consilium-link:hover { background: var(--gold-light); border-color: var(--gold-light); color: #14284b; text-decoration: none; }
+/* ---------- Consilium: link in the top bar; in the menu on phones ---------- */
 .main-nav > a.nav-consilium { display: none; }
 @media (max-width: 600px) {
     .utility-inner .consilium-link { display: none; }
