@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="description" content="Les conseils thématiques de l’ESCLD : droit constitutionnel, droits de l’homme, institutions européennes, diplomatie, droit de l’environnement, justice et contentieux.">
-    <title>Nos conseils</title>
+    <title>Conseils | ESCLD</title>
     <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/assets/css/style.css">
 
@@ -16,7 +16,7 @@
   <meta property="og:site_name" content="European Student Council for Law and Diplomacy">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_GB">
-  <meta property="og:title" content="Nos conseils | ESCLD">
+  <meta property="og:title" content="Conseils | ESCLD">
   <meta property="og:description" content="Les conseils thématiques de l’ESCLD : droit constitutionnel, droits de l’homme, institutions européennes, diplomatie, droit de l’environnement, justice et contentieux.">
   <meta property="og:url" content="https://escld.eu/fr/councils/">
   <meta property="og:image" content="https://escld.eu/assets/img/og-image.png">
@@ -28,6 +28,8 @@
   <link rel="alternate" hreflang="fr" href="https://escld.eu/fr/councils/">
   <link rel="alternate" hreflang="x-default" href="https://escld.eu/councils/">
   <script src="/assets/js/lang.js" defer></script>
+  <link rel="stylesheet" href="/assets/css/institution.css">
+  <script src="/assets/js/theme.js"></script>
 </head>
 
 <body>
@@ -35,24 +37,42 @@
     <div class="topline"></div>
 
     <header class="site-header">
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <a href="/fr/search/">Rechercher</a>
+        <a href="/fr/member-area/">Espace adhérents</a>
+        <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Mode nuit"><span>Jour</span><span>Nuit</span></button>
+        <div class="lang-switch" data-lang-switch role="group" aria-label="Langue"><a href="/councils/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/fr/councils/" hreflang="fr" lang="fr" aria-current="true" aria-label="Français">FR</a></div>
+      </div>
+    </div>
     <div class="nav-wrap">
       <a class="brand" href="/fr/" aria-label="ESCLD, accueil">
-        <img class="brand-mark" src="/assets/img/logo-escld.svg" alt="ESCLD" width="46" height="46">
+        <img class="brand-mark" src="/assets/img/logo-escld.svg" alt="" width="54" height="54">
         <span>
           <span class="brand-name">European Student Council</span>
           <span class="brand-sub">for Law and Diplomacy</span>
         </span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le menu">Menu ☰</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le menu">Menu</button>
       <nav class="main-nav" aria-label="Navigation principale">
-        <a href="/fr/">Accueil</a>
         <a href="/fr/about/">L’association</a>
-        <a href="/fr/councils/" aria-current="page">Nos conseils</a>
+        <div class="nav-group">
+          <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="menu-conseils" aria-current="true">Conseils</button>
+          <ul class="submenu" id="menu-conseils" hidden>
+            <li class="submenu-all"><a href="/fr/councils/" aria-current="page">Tous les conseils</a></li>
+            <li><a href="/fr/councils/constitutional-law/">Droit constitutionnel et théorie du droit</a></li>
+            <li><a href="/fr/councils/human-rights/">Droits de l’homme et libertés fondamentales</a></li>
+            <li><a href="/fr/councils/european-institutions/">Institutions et gouvernance européennes</a></li>
+            <li><a href="/fr/councils/international-relations/">Relations internationales et diplomatie</a></li>
+            <li><a href="/fr/councils/climate-environmental-law/">Droit du climat et de l’environnement</a></li>
+            <li><a href="/fr/councils/students-representation/">Représentation mondiale des étudiants en droit et diplomatie</a></li>
+            <li><a href="/fr/councils/justice-litigation/">Justice et contentieux</a></li>
+          </ul>
+        </div>
         <a href="/fr/publications/">Publications</a>
         <a href="/fr/members/">Membres</a>
-        <a href="/fr/join/">Nous rejoindre</a>
-        <a class="nav-cta" href="/fr/contact/">Contact ↗</a>
-        <div class="lang-switch" data-lang-switch role="group" aria-label="Langue"><a href="/councils/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/fr/councils/" hreflang="fr" lang="fr" aria-current="true" aria-label="Français">FR</a></div>
+        <a href="/fr/contact/">Contact</a>
+        <a class="nav-cta" href="/fr/join/">Nous rejoindre</a>
       </nav>
     </div>
   </header>
@@ -61,8 +81,9 @@
         <!-- En-tête de la page -->
         <section class="page-hero">
             <div class="page-hero-inner">
-                <div class="breadcrumb"><a href="https://escld.eu/fr/">Accueil</a> &nbsp; / &nbsp; Nos conseils</div>
-                <h1>Des domaines d’étude différents, un même dialogue.</h1>
+                <div class="breadcrumb"><a href="/fr/">Accueil</a> &nbsp; / &nbsp; Conseils</div>
+                <h1>Conseils</h1>
+<p class="page-lead">Des domaines d’étude différents, un même dialogue.</p>
                 <p>Les conseils thématiques définissent les grands axes de réflexion et de recherche de l’ESCLD.</p>
             </div>
         </section>
@@ -71,8 +92,7 @@
         <section class="section">
             <div class="section-inner">
                 <div class="section-heading">
-                    <div class="small-label">Conseils</div>
-                    <h2>Explorer les grandes questions juridiques et internationales.</h2>
+                    <h2>Explorer les grandes questions juridiques et internationales</h2>
                     <p>Chaque domaine peut accueillir des projets de recherche, des articles, des discussions et des initiatives collaboratives au sein de ses départements.</p>
                 </div>
 
@@ -83,7 +103,7 @@
                         <p>Droit constitutionnel, théorie du droit, philosophie du droit et droits fondamentaux.</p>
                         <div class="council-card-meta">
                             <span class="pill">Droit public</span>
-                            <span class="council-card-more" aria-hidden="true">Découvrir ↗</span>
+                            <span class="council-card-more" aria-hidden="true">Découvrir</span>
                         </div>
                     </article>
 
@@ -93,7 +113,7 @@
                         <p>Droits de l’homme, droit international humanitaire, CEDH et protection des minorités.</p>
                         <div class="council-card-meta">
                             <span class="pill">Droits fondamentaux</span>
-                            <span class="council-card-more" aria-hidden="true">Découvrir ↗</span>
+                            <span class="council-card-more" aria-hidden="true">Découvrir</span>
                         </div>
                     </article>
 
@@ -103,7 +123,7 @@
                         <p>Droit de l’Union européenne, institutions et politiques européennes, Conseil de l’Europe.</p>
                         <div class="council-card-meta">
                             <span class="pill">Affaires européennes</span>
-                            <span class="council-card-more" aria-hidden="true">Découvrir ↗</span>
+                            <span class="council-card-more" aria-hidden="true">Découvrir</span>
                         </div>
                     </article>
 
@@ -113,7 +133,7 @@
                         <p>Relations internationales, diplomatie, politique étrangère et institutions internationales.</p>
                         <div class="council-card-meta">
                             <span class="pill">Relations internationales</span>
-                            <span class="council-card-more" aria-hidden="true">Découvrir ↗</span>
+                            <span class="council-card-more" aria-hidden="true">Découvrir</span>
                         </div>
                     </article>
 
@@ -123,7 +143,7 @@
                         <p>Droit de l’environnement, droit du climat, transition écologique et accords internationaux sur le climat.</p>
                         <div class="council-card-meta">
                             <span class="pill">Droit du climat</span>
-                            <span class="council-card-more" aria-hidden="true">Découvrir ↗</span>
+                            <span class="council-card-more" aria-hidden="true">Découvrir</span>
                         </div>
                     </article>
 
@@ -133,7 +153,7 @@
                         <p>Représentation des membres et des étudiants du monde entier, coopération, dialogue et mise en réseau.</p>
                         <div class="council-card-meta">
                             <span class="pill">Représentation</span>
-                            <span class="council-card-more" aria-hidden="true">Découvrir ↗</span>
+                            <span class="council-card-more" aria-hidden="true">Découvrir</span>
                         </div>
                     </article>
 
@@ -143,7 +163,7 @@
                         <p>Contentieux, voies de recours, stratégie procédurale, droits et libertés.</p>
                         <div class="council-card-meta">
                             <span class="pill">Action en justice</span>
-                            <span class="council-card-more" aria-hidden="true">Découvrir ↗</span>
+                            <span class="council-card-more" aria-hidden="true">Découvrir</span>
                         </div>
                     </article>
 
@@ -153,7 +173,7 @@
                         <p>La liste des conseils est ouverte. De nouveaux conseils peuvent être créés selon les propositions des membres et la taille de l’association.</p>
                         <div class="council-card-meta">
                             <span></span>
-                            <span class="council-card-more" aria-hidden="true">Envoyer une proposition ↗</span>
+                            <span class="council-card-more" aria-hidden="true">Envoyer une proposition</span>
                         </div>
                     </article>
                 </div>
@@ -174,7 +194,7 @@
 
                 <div>
                     <p>Les personnes intéressées peuvent contacter l’association pour présenter leurs domaines d’étude, proposer un sujet de publication ou manifester leur intérêt pour de futurs projets.</p>
-                    <a class="button" href="/fr/contact/">Contacter l’ESCLD ↗</a>
+                    <a class="button" href="/fr/contact/">Contacter l’ESCLD</a>
                 </div>
             </div>
         </section>
@@ -198,9 +218,9 @@
           <h3>L’ESCLD</h3>
           <div class="footer-links">
             <a href="/fr/about/">L’association</a>
-            <a href="/fr/councils/">Nos conseils</a>
+            <a href="/fr/councils/">Conseils</a>
             <a href="/fr/publications/">Publications</a>
-            <a href="/fr/members/">Membres représentants</a>
+            <a href="/fr/members/">Membres</a>
           </div>
         </nav>
         <nav class="footer-col" aria-label="S’engager">
@@ -208,8 +228,8 @@
           <div class="footer-links">
             <a href="/fr/join/">Nous rejoindre</a>
             <a href="/fr/member-area/">Espace adhérents</a>
-            <a href="/fr/contact/">Formulaire de contact</a>
-            <a href="/fr/#site-directory">Rechercher sur le site</a>
+            <a href="/fr/contact/">Contact</a>
+            <a href="/fr/search/">Rechercher</a>
           </div>
         </nav>
         <div class="footer-col footer-col--contact">

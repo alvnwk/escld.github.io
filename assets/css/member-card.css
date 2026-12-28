@@ -251,3 +251,46 @@ h1 {
 }
 .lang-switch a:hover { color: #fff; }
 .lang-switch a[aria-current="true"] { background: var(--gold); color: var(--navy); }
+
+/* ===== Institutional design: white page, thin rules ===== */
+:root { --navy: #14284b; --navy-dark: #0f1f3b; --gold: #b8924a; --gold-light: #e6d3a6; --gold-dark: #7d5f25; --ink: #1d2738; --muted: #536074; --ivory: #fff; --line: #d9dde5; }
+body { background: #f4f5f8; }
+.back-link { color: var(--navy); font-size: 15px; letter-spacing: 0; }
+.back-link:hover { color: var(--navy); text-decoration: underline; text-underline-offset: 4px; }
+.card { border: 1px solid var(--line); border-radius: 0; background: #fff; box-shadow: none; }
+.card-header::after { background: var(--gold); }
+.card-brand small { font-size: 14px; font-weight: 400; letter-spacing: 0; text-transform: none; }
+.card-body { background: #fff; }
+.card-label { font-size: 14px; letter-spacing: 0; }
+.member-photo { border: 0; border-radius: 0; box-shadow: none; }
+.roles li { font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; }
+.card-meta { border-radius: 0; }
+.card-meta dt { font-size: 14px; font-weight: 400; letter-spacing: 0; text-transform: none; }
+.card-meta dd { font-size: 15px; }
+.status::before { box-shadow: none; }
+.note { font-size: 13.5px; }
+.card-footer { font-size: 14px; }
+.lang-switch { padding: 0; border: 0; border-radius: 0; }
+.lang-switch a { min-width: 0; padding: 6px 8px; border-radius: 0; color: var(--navy); font-size: 14px; font-weight: 500; letter-spacing: 0; }
+.lang-switch a:hover { color: var(--navy); text-decoration: underline; }
+.lang-switch a[aria-current="true"] { background: none; color: var(--navy); font-weight: 700; box-shadow: inset 0 -2px 0 var(--gold); }
+.member-photo { border-radius: 50%; }
+.card-topbar > .card-topbar { flex: 1; margin-bottom: 0; }
+
+/* Day / night switch (assets/js/theme.js) */
+.theme-toggle { display: none; margin-left: auto; padding: 0; border: 0; background: none; color: var(--navy); font: inherit; font-size: 14px; cursor: pointer; }
+[data-theme] .theme-toggle { display: inline-flex; }
+.theme-toggle span { padding: 6px 7px; }
+.theme-toggle[aria-checked="false"] span:first-child, .theme-toggle[aria-checked="true"] span:last-child { font-weight: 700; box-shadow: inset 0 -2px 0 var(--gold); }
+.theme-toggle:focus-visible, .lang-switch a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+@media (max-width: 480px) {
+    .theme-toggle[aria-checked="false"] span:first-child, .theme-toggle[aria-checked="true"] span:last-child { display: none; }
+}
+@media screen {
+    [data-theme="night"] { color-scheme: dark; --navy: #f2f5fa; --gold-dark: #dcc08a; --ink: #dfe5ef; --muted: #b3bed0; --line: #33425f; }
+    [data-theme="night"] body { background: #131d31; }
+    [data-theme="night"] :is(.card, .card-body, .card-meta) { background: #1c2943; }
+    [data-theme="night"] :is(.card-header, .card-footer) { background: #1c3159; }
+}
+/* Overall scale, same value as in institution.css */
+@media screen and (min-width: 761px) { html { zoom: .94; } body { min-height: calc(100vh / .94); } }

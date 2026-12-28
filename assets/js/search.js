@@ -20,27 +20,23 @@
     return value
       .normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[’']/g, " ")
       .toLowerCase()
       .trim();
   }
 
   function updateResources() {
-    const query = normalize(input.value);
+    const words = normalize(input.value).split(/\s+/).filter(Boolean);
     let visible = 0;
 
     cards.forEach(card => {
-      const haystack = normalize([
-        card.innerText,
-        card.dataset.search || "",
-        card.getAttribute("href") || ""
-      ].join(" "));
+      const haystack = normalize(card.textContent + " " + (card.dataset.search || ""));
 
       const typeMatches =
         activeFilter === "all" ||
         card.dataset.resourceType === activeFilter;
 
-      const textMatches =
-        !query || haystack.includes(query);
+      const textMatches = words.every(word => haystack.includes(word));
 
       const show = typeMatches && textMatches;
 
@@ -53,8 +49,8 @@
 
     status.textContent =
       document.documentElement.lang === "fr"
-          ? `${visible} ressource${visible === 1 ? "" : "s"} trouvée${visible === 1 ? "" : "s"}`
-          : `${visible} resource${visible === 1 ? "" : "s"} found`;
+          ? `${visible} résultat${visible > 1 ? "s" : ""}`
+          : `${visible} result${visible === 1 ? "" : "s"}`;
   }
 
   input.addEventListener("input", updateResources);
@@ -78,5 +74,7 @@
     });
   });
 
+  // The search can be opened with a word already filled in: /search/?q=litigation
+  input.value = new URLSearchParams(location.search).get("q") || "";
   updateResources();
 })();

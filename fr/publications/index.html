@@ -4,9 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="description" content="Publications, analyses juridiques et actualités de l’European Student Council for Law and Diplomacy (ESCLD).">
-    <title>
-      Nos publications
-    </title>
+    <title>Publications | ESCLD</title>
     <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/assets/css/pages/publications.css">
@@ -19,7 +17,7 @@
   <meta property="og:site_name" content="European Student Council for Law and Diplomacy">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_GB">
-  <meta property="og:title" content="Nos publications | ESCLD">
+  <meta property="og:title" content="Publications | ESCLD">
   <meta property="og:description" content="Publications, analyses juridiques et actualités de l’European Student Council for Law and Diplomacy (ESCLD).">
   <meta property="og:url" content="https://escld.eu/fr/publications/">
   <meta property="og:image" content="https://escld.eu/assets/img/og-image.png">
@@ -31,6 +29,8 @@
   <link rel="alternate" hreflang="fr" href="https://escld.eu/fr/publications/">
   <link rel="alternate" hreflang="x-default" href="https://escld.eu/publications/">
   <script src="/assets/js/lang.js" defer></script>
+  <link rel="stylesheet" href="/assets/css/institution.css">
+  <script src="/assets/js/theme.js"></script>
 </head>
   <body>
     <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -38,24 +38,42 @@
     <div class="topline"></div>
 
     <header class="site-header">
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <a href="/fr/search/">Rechercher</a>
+        <a href="/fr/member-area/">Espace adhérents</a>
+        <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Mode nuit"><span>Jour</span><span>Nuit</span></button>
+        <div class="lang-switch" data-lang-switch role="group" aria-label="Langue"><a href="/publications/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/fr/publications/" hreflang="fr" lang="fr" aria-current="true" aria-label="Français">FR</a></div>
+      </div>
+    </div>
     <div class="nav-wrap">
       <a class="brand" href="/fr/" aria-label="ESCLD, accueil">
-        <img class="brand-mark" src="/assets/img/logo-escld.svg" alt="ESCLD" width="46" height="46">
+        <img class="brand-mark" src="/assets/img/logo-escld.svg" alt="" width="54" height="54">
         <span>
           <span class="brand-name">European Student Council</span>
           <span class="brand-sub">for Law and Diplomacy</span>
         </span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le menu">Menu ☰</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le menu">Menu</button>
       <nav class="main-nav" aria-label="Navigation principale">
-        <a href="/fr/">Accueil</a>
         <a href="/fr/about/">L’association</a>
-        <a href="/fr/councils/">Nos conseils</a>
+        <div class="nav-group">
+          <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="menu-conseils">Conseils</button>
+          <ul class="submenu" id="menu-conseils" hidden>
+            <li class="submenu-all"><a href="/fr/councils/">Tous les conseils</a></li>
+            <li><a href="/fr/councils/constitutional-law/">Droit constitutionnel et théorie du droit</a></li>
+            <li><a href="/fr/councils/human-rights/">Droits de l’homme et libertés fondamentales</a></li>
+            <li><a href="/fr/councils/european-institutions/">Institutions et gouvernance européennes</a></li>
+            <li><a href="/fr/councils/international-relations/">Relations internationales et diplomatie</a></li>
+            <li><a href="/fr/councils/climate-environmental-law/">Droit du climat et de l’environnement</a></li>
+            <li><a href="/fr/councils/students-representation/">Représentation mondiale des étudiants en droit et diplomatie</a></li>
+            <li><a href="/fr/councils/justice-litigation/">Justice et contentieux</a></li>
+          </ul>
+        </div>
         <a href="/fr/publications/" aria-current="page">Publications</a>
         <a href="/fr/members/">Membres</a>
-        <a href="/fr/join/">Nous rejoindre</a>
-        <a class="nav-cta" href="/fr/contact/">Contact ↗</a>
-        <div class="lang-switch" data-lang-switch role="group" aria-label="Langue"><a href="/publications/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/fr/publications/" hreflang="fr" lang="fr" aria-current="true" aria-label="Français">FR</a></div>
+        <a href="/fr/contact/">Contact</a>
+        <a class="nav-cta" href="/fr/join/">Nous rejoindre</a>
       </nav>
     </div>
   </header>
@@ -63,9 +81,10 @@
     <main id="contenu">
       <section class="page-hero">
         <div class="page-hero-inner">
-          <div class="breadcrumb"><a href="https://escld.eu/fr/">Accueil</a> &nbsp; / &nbsp; Nos publications</div>
+          <div class="breadcrumb"><a href="/fr/">Accueil</a> &nbsp; / &nbsp; Publications</div>
 
-          <h1>Analyses, idées et actualités.</h1>
+          <h1>Publications</h1>
+<p class="page-lead">Analyses, idées et actualités.</p>
 
           <p>
            Découvrez les publications de la communauté ESCLD, leur conseil de rattachement et les langues disponibles.
@@ -78,7 +97,7 @@
           <div class="section-heading">
             <div class="small-label">Espace éditorial</div>
 
-            <h2>Le savoir est fait pour être partagé.</h2>
+            <h2>Le savoir est fait pour être partagé</h2>
 
             <p>
               Chaque publication indique son conseil, présente un court résumé et renvoie vers les versions linguistiques disponibles.
@@ -136,7 +155,7 @@
                     <div class="publication-languages" aria-label="Langues disponibles">
                       <a class="publication-language" href="/publications/art-cn01-000001-fr.html" lang="fr" hreflang="fr" aria-label="Lire la publication en français">FR</a>
                     </div>
-                    <span class="pub-read" aria-hidden="true">Lire <span>↗</span></span>
+                    <span class="pub-read" aria-hidden="true">Lire</span>
                   </div>
                 </div>
               </div>
@@ -189,9 +208,9 @@
           <h3>L’ESCLD</h3>
           <div class="footer-links">
             <a href="/fr/about/">L’association</a>
-            <a href="/fr/councils/">Nos conseils</a>
+            <a href="/fr/councils/">Conseils</a>
             <a href="/fr/publications/">Publications</a>
-            <a href="/fr/members/">Membres représentants</a>
+            <a href="/fr/members/">Membres</a>
           </div>
         </nav>
         <nav class="footer-col" aria-label="S’engager">
@@ -199,8 +218,8 @@
           <div class="footer-links">
             <a href="/fr/join/">Nous rejoindre</a>
             <a href="/fr/member-area/">Espace adhérents</a>
-            <a href="/fr/contact/">Formulaire de contact</a>
-            <a href="/fr/#site-directory">Rechercher sur le site</a>
+            <a href="/fr/contact/">Contact</a>
+            <a href="/fr/search/">Rechercher</a>
           </div>
         </nav>
         <div class="footer-col footer-col--contact">

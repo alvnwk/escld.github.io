@@ -41,4 +41,19 @@
     const status = form.querySelector('[data-form-status]');
     if (status) status.textContent = FR ? 'Votre messagerie devrait s’ouvrir avec un message prérempli. Vérifiez-le, puis envoyez-le.' : 'Your e-mail application should open with a pre-filled message. Check it, then send it.';
   }));
+
+  // Submenu of the councils (header)
+  document.querySelectorAll('.submenu-toggle').forEach(button => {
+    const menu = document.getElementById(button.getAttribute('aria-controls'));
+    if (!menu) return;
+    const set = open => { menu.hidden = !open; button.setAttribute('aria-expanded', String(open)); };
+    button.addEventListener('click', () => set(menu.hidden));
+    document.addEventListener('click', event => { if (!button.parentElement.contains(event.target)) set(false); });
+    button.parentElement.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !menu.hidden) { set(false); button.focus(); }
+    });
+    button.parentElement.addEventListener('focusout', event => {
+      if (innerWidth > 1080 && event.relatedTarget && !button.parentElement.contains(event.relatedTarget)) set(false);
+    });
+  });
 })();

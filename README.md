@@ -18,13 +18,15 @@ Site statique bilingue (anglais / français) publié avec GitHub Pages sur **esc
 │   └── justice-litigation/      VII Justice et contentieux
 ├── publications/        Liste des publications + articles (art-….html)
 ├── members/             Annuaire + cartes de représentant (president.html, vice-president.html…)
-├── join/  contact/  legal/  instagram/
+├── search/              Recherche sur le site (résultats listés dans la page)
+├── join/  contact/  legal/  instagram/  member-area/
 ├── 404.html             Page d’erreur (bilingue)
 ├── fr/                  Site français : même arborescence (escld.eu/fr/…)
 ├── assets/
 │   ├── css/             style.css (commun), fonts.css, member-card.css
+│   │                    institution.css : design actuel, chargé en dernier (couleurs du jour en haut du fichier, de la nuit en bas)
 │   │   └── pages/       styles propres à une page (home, members, publications, article…)
-│   ├── js/              main.js (menu, formulaire), lang.js (EN/FR) et scripts de page
+│   ├── js/              main.js (menu, formulaire), lang.js (EN/FR), theme.js (jour/nuit) et scripts de page
 │   ├── img/             logo, favicon, image de partage
 │   │   └── members/     photos des représentants
 │   └── fonts/           polices DM Sans et Playfair Display (licence SIL OFL)
@@ -41,9 +43,10 @@ Chaque page existe en deux exemplaires : `about/index.html` (anglais) et `fr/abo
 ## Tâches courantes
 
 - **Ajouter un représentant** : copiez `members/president.html` (et sa version `fr/`), changez le nom, la fonction et la photo, puis ajoutez une carte dans `members/index.html` (et `fr/members/index.html`). Les photos vont dans `assets/img/members/` (carrées, 500 × 500 px environ).
-- **Ajouter une publication** : placez l’article dans `publications/`, puis copiez le modèle de carte laissé en commentaire dans `publications/index.html` (et sa version française). Pensez à mettre à jour le bloc « Latest publication » de l’accueil.
-- **Annoncer un événement** : sur l’accueil, remplacez le bloc `home-events-empty` par la liste donnée en commentaire juste au-dessus (dans les deux langues).
-- **Ajouter un conseil** : copiez un dossier de `councils/` (et de `fr/councils/`), puis ajoutez sa carte dans `councils/index.html`.
+- **Ajouter une publication** : placez l’article dans `publications/`, puis copiez le modèle de carte laissé en commentaire dans `publications/index.html` (et sa version française). Pensez à mettre à jour le bloc `news-pub` des deux accueils.
+- **Annoncer un événement** : sur l’accueil, remplacez le premier paragraphe du bloc `news-events` (« Prochains événements »), dans les deux langues.
+- **Rendre une page trouvable** : ajoutez un lien `resource-card` dans `search/index.html` et `fr/search/index.html`.
+- **Ajouter un conseil** : copiez un dossier de `councils/` (et de `fr/councils/`), puis ajoutez sa carte dans `councils/index.html`. Ajoutez-le aussi à la liste du menu (`submenu`), présente dans l’en-tête de toutes les pages, et à la liste des conseils des deux accueils.
 
 ## Anciennes adresses
 

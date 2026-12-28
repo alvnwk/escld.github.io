@@ -1,0 +1,283 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <meta
+      name="description"
+      content="Search the ESCLD website for a page, a council, a member or a publication."
+    >
+
+    <title>Search | ESCLD</title>
+
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/css/style.css">
+  
+  <!-- Sharing and search engines -->
+  <link rel="canonical" href="https://escld.eu/search/">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="European Student Council for Law and Diplomacy">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:title" content="Search | ESCLD">
+  <meta property="og:description" content="Search the ESCLD website for a page, a council, a member or a publication.">
+  <meta property="og:url" content="https://escld.eu/search/">
+  <meta property="og:image" content="https://escld.eu/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ESCLD logo and motto on a navy background">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="https://escld.eu/search/">
+  <link rel="alternate" hreflang="fr" href="https://escld.eu/fr/search/">
+  <link rel="alternate" hreflang="x-default" href="https://escld.eu/search/">
+  <script src="/assets/js/lang.js" defer></script>
+  <link rel="stylesheet" href="/assets/css/pages/home.css">
+  <link rel="stylesheet" href="/assets/css/institution.css">
+  <script src="/assets/js/theme.js"></script>
+</head>
+
+  <body>
+    <a class="skip-link" href="#contenu">Skip to content</a>
+
+    <div class="topline"></div>
+
+    <!-- En-tête et navigation -->
+    <header class="site-header">
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <a href="/search/" aria-current="page">Search</a>
+        <a href="/member-area/">Member area</a>
+        <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Night mode"><span>Day</span><span>Night</span></button>
+        <div class="lang-switch" data-lang-switch role="group" aria-label="Language"><a href="/search/" hreflang="en" lang="en" aria-current="true" aria-label="English">EN</a><a href="/fr/search/" hreflang="fr" lang="fr" aria-label="Français">FR</a></div>
+      </div>
+    </div>
+    <div class="nav-wrap">
+      <a class="brand" href="/" aria-label="ESCLD, home">
+        <img class="brand-mark" src="/assets/img/logo-escld.svg" alt="" width="54" height="54">
+        <span>
+          <span class="brand-name">European Student Council</span>
+          <span class="brand-sub">for Law and Diplomacy</span>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open menu">Menu</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="/about/">The Association</a>
+        <div class="nav-group">
+          <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="menu-councils">Councils</button>
+          <ul class="submenu" id="menu-councils" hidden>
+            <li class="submenu-all"><a href="/councils/">All councils</a></li>
+            <li><a href="/councils/constitutional-law/">Constitutional Law and Legal Theory</a></li>
+            <li><a href="/councils/human-rights/">Human Rights and Fundamental Freedoms</a></li>
+            <li><a href="/councils/european-institutions/">European Institutions and Governance</a></li>
+            <li><a href="/councils/international-relations/">International Relations and Diplomacy</a></li>
+            <li><a href="/councils/climate-environmental-law/">Climate and Environmental Law</a></li>
+            <li><a href="/councils/students-representation/">Global Law and Diplomacy Students’ Representation</a></li>
+            <li><a href="/councils/justice-litigation/">Justice and Litigation</a></li>
+          </ul>
+        </div>
+        <a href="/publications/">Publications</a>
+        <a href="/members/">Members</a>
+        <a href="/contact/">Contact</a>
+        <a class="nav-cta" href="/join/">Join us</a>
+      </nav>
+    </div>
+  </header>
+
+    <main id="contenu">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="breadcrumb"><a href="/">Home</a> &nbsp; / &nbsp; Search</div>
+        <h1>Search</h1>
+        <p>Find a page, a council, a member or a publication.</p>
+      </div>
+    </section>
+
+    <!-- To add an entry: copy a "resource-card" link. data-search holds extra keywords. -->
+    <section class="resource-hub" id="site-directory">
+      <div class="resource-hub-inner">
+        <label class="search-label" for="resourceSearch">What are you looking for?</label>
+        <div class="resource-search-wrap">
+          <input type="search" id="resourceSearch" name="q" placeholder="For example: human rights" autocomplete="off" aria-describedby="resourceStatus">
+        </div>
+
+        <div class="resource-filters" role="group" aria-label="Filter the results">
+          <button class="resource-filter active" type="button" data-resource-filter="all" aria-pressed="true">All</button>
+          <button class="resource-filter" type="button" data-resource-filter="page" aria-pressed="false">Pages</button>
+          <button class="resource-filter" type="button" data-resource-filter="council" aria-pressed="false">Councils</button>
+          <button class="resource-filter" type="button" data-resource-filter="member" aria-pressed="false">Members</button>
+          <button class="resource-filter" type="button" data-resource-filter="publication" aria-pressed="false">Publications</button>
+        </div>
+
+        <p class="resource-status" id="resourceStatus" role="status" aria-live="polite"></p>
+
+        <div id="resourceResults">
+          <a class="resource-card" data-resource-type="page" href="/about/" data-search="about association mission history organisation governance institution">
+            <span class="resource-type">Page</span>
+            <strong>The Association</strong>
+            <p>Learn about the association’s mission and organisation.</p>
+          </a>
+          <a class="resource-card" data-resource-type="page" href="/councils/" data-search="councils directory departments committees organisation">
+            <span class="resource-type">Page</span>
+            <strong>Councils</strong>
+            <p>Browse the ESCLD’s thematic councils and areas of work.</p>
+          </a>
+          <a class="resource-card" data-resource-type="page" href="/members/" data-search="members people representatives leadership profiles president annuaire">
+            <span class="resource-type">Page</span>
+            <strong>Members</strong>
+            <p>Find representative member profiles and official association roles.</p>
+          </a>
+          <a class="resource-card" data-resource-type="page" href="/join/" data-search="join membership participate become member involvement adhésion">
+            <span class="resource-type">Page</span>
+            <strong>Join us</strong>
+            <p>Learn how to participate in the association and explore membership.</p>
+          </a>
+          <a class="resource-card" data-resource-type="page" href="/contact/" data-search="contact email message questions get in touch">
+            <span class="resource-type">Page</span>
+            <strong>Contact</strong>
+            <p>Get in touch with the association for enquiries and correspondence.</p>
+          </a>
+          <a class="resource-card" data-resource-type="page" href="/member-area/" data-search="espace adhérents membres vote assemblée générale renouveler adhésion bureau member area votes general meeting renew membership workspace board">
+            <span class="resource-type">Page</span>
+            <strong>Member area</strong>
+            <p>Membership, votes, resources and access to the Board’s workspace.</p>
+          </a>
+          <a class="resource-card" data-resource-type="page" href="/instagram/" data-search="instagram réseaux sociaux actualités social media news">
+            <span class="resource-type">Page</span>
+            <strong>Instagram</strong>
+            <p>The association’s official Instagram account.</p>
+          </a>
+          <a class="resource-card" data-resource-type="page" href="/legal/" data-search="legal notice privacy legal information mentions légales">
+            <span class="resource-type">Page</span>
+            <strong>Legal notice</strong>
+            <p>Consult the website’s legal and administrative information.</p>
+          </a>
+          <a class="resource-card" data-resource-type="council" href="/councils/constitutional-law/" data-search="constitutional law and legal theory council public law constitutional law constitutional review legal theory philosophy of law">
+            <span class="resource-type">Council</span>
+            <strong>Constitutional Law and Legal Theory Council</strong>
+            <p>Constitutional law, legal theory, philosophy of law and fundamental rights.</p>
+          </a>
+          <a class="resource-card" data-resource-type="council" href="/councils/human-rights/" data-search="human rights and fundamental freedoms council fundamental rights fundamental freedoms european convention on human rights international humanitarian law minority protection">
+            <span class="resource-type">Council</span>
+            <strong>Human Rights and Fundamental Freedoms Council</strong>
+            <p>Human rights, international humanitarian law, the ECHR and minority protection.</p>
+          </a>
+          <a class="resource-card" data-resource-type="council" href="/councils/european-institutions/" data-search="european institutions and governance council european affairs european union law european institutions european policies the council of europe">
+            <span class="resource-type">Council</span>
+            <strong>European Institutions and Governance Council</strong>
+            <p>EU law, European institutions and policies, and the Council of Europe.</p>
+          </a>
+          <a class="resource-card" data-resource-type="council" href="/councils/international-relations/" data-search="international relations and diplomacy council international relations diplomatic practice international organisations foreign policy peace and security">
+            <span class="resource-type">Council</span>
+            <strong>International Relations and Diplomacy Council</strong>
+            <p>International relations, diplomacy, foreign policy and international institutions.</p>
+          </a>
+          <a class="resource-card" data-resource-type="council" href="/councils/climate-environmental-law/" data-search="climate and environmental law council climate law international climate law european environmental law climate litigation environmental rights">
+            <span class="resource-type">Council</span>
+            <strong>Climate and Environmental Law Council</strong>
+            <p>Environmental law, climate law, ecological transition and international climate agreements.</p>
+          </a>
+          <a class="resource-card" data-resource-type="council" href="/councils/students-representation/" data-search="global law and diplomacy students representation council representation member representation international network student cooperation dialogue and exchange">
+            <span class="resource-type">Council</span>
+            <strong>Global Law and Diplomacy Students’ Representation Council</strong>
+            <p>Representation of members and students around the world, cooperation, dialogue and networking.</p>
+          </a>
+          <a class="resource-card" data-resource-type="council" href="/councils/justice-litigation/" data-search="justice litigation courts legal proceedings disputes legal action contentieux action en justice">
+            <span class="resource-type">Council</span>
+            <strong>Justice and Litigation Council</strong>
+            <p>Explore the council dedicated to justice, litigation and legal proceedings.</p>
+          </a>
+          <a class="resource-card" data-resource-type="member" href="/members/president.html" data-search="Alvin N founding president constitutional law legal theory council director">
+            <span class="resource-type">Member</span>
+            <strong>Alvin N.</strong>
+            <p>Founding President</p>
+          </a>
+          <a class="resource-card" data-resource-type="member" href="/members/vice-president.html" data-search="Célia L vice president vice-president executive board">
+            <span class="resource-type">Member</span>
+            <strong>Célia L.</strong>
+            <p>Vice-President</p>
+          </a>
+          <a class="resource-card" data-resource-type="member" href="/members/secretary-general.html" data-search="jade b secrétaire générale communication bureau exécutif secretary general communications executive board">
+            <span class="resource-type">Member</span>
+            <strong>Jade B.</strong>
+            <p>Secretary-General, Communications Manager</p>
+          </a>
+          <a class="resource-card" data-resource-type="member" href="/members/human-rights-and-fundamental-freedoms-council-director.html" data-search="norah b directrice conseil droits de l’homme libertés fondamentales director human rights council">
+            <span class="resource-type">Member</span>
+            <strong>Norah B.</strong>
+            <p>Human Rights and Fundamental Freedoms Council Director</p>
+          </a>
+          <a class="resource-card" data-resource-type="publication" href="/publications/" data-search="publications articles research analysis papers legal scholarship travaux">
+            <span class="resource-type">Publication</span>
+            <strong>Publications</strong>
+            <p>Find the association’s published work, analysis and research contributions.</p>
+          </a>
+          <a class="resource-card" data-resource-type="publication" href="/publications/art-cn01-000001-fr.html" data-search="article cn01-000001 souverain nation peuple nationalité citoyenneté droit de vote constitutionnel sovereign nationality citizenship voting rights constitutional">
+            <span class="resource-type">Publication</span>
+            <strong>The Identity of the Sovereign in French Constitutional Law</strong>
+            <p>Article in French. Examining the limits of citizenship.</p>
+          </a>
+        </div>
+
+        <div class="resource-empty" id="resourceEmpty">
+          <strong>No results</strong>
+          Try a shorter word or choose “All”. You can also write to us from the <a href="/contact/">Contact</a> page.
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <img class="brand-mark" src="/assets/img/logo-escld.svg" alt="ESCLD" width="46" height="46">
+            <span>
+              <span class="brand-name">European Student Council</span>
+              <span class="brand-sub">for Law and Diplomacy</span>
+            </span>
+          </a>
+          <p>A student-led association dedicated to promoting the study and understanding of law, diplomacy, international relations, and European affairs.</p>
+        </div>
+        <nav class="footer-col" aria-label="The ESCLD">
+          <h3>The ESCLD</h3>
+          <div class="footer-links">
+            <a href="/about/">The Association</a>
+            <a href="/councils/">Councils</a>
+            <a href="/publications/">Publications</a>
+            <a href="/members/">Members</a>
+          </div>
+        </nav>
+        <nav class="footer-col" aria-label="Get involved">
+          <h3>Get involved</h3>
+          <div class="footer-links">
+            <a href="/join/">Join us</a>
+            <a href="/member-area/">Member area</a>
+            <a href="/contact/">Contact</a>
+            <a href="/search/">Search</a>
+          </div>
+        </nav>
+        <div class="footer-col footer-col--contact">
+          <h3>Contact</h3>
+          <div class="footer-links">
+            <a href="mailto:contact@escld.eu">contact@escld.eu</a>
+            <a href="https://www.linkedin.com/company/escld/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/escld.eu/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="/legal/">Legal notice</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> European Student Council for Law and Diplomacy</span>
+        <span lang="fr">Du droit naissent les voix qui rapprochent les nations</span>
+      </div>
+    </div>
+  </footer>
+    <script src="/assets/js/search.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

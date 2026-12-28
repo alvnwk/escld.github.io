@@ -10,7 +10,7 @@
       content="Découvrez la mission, les valeurs et l’organisation de l’European Student Council for Law and Diplomacy (ESCLD)."
     >
 
-    <title>Qui sommes-nous</title>
+    <title>L’association | ESCLD</title>
 
     <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/assets/css/style.css">
@@ -22,7 +22,7 @@
   <meta property="og:site_name" content="European Student Council for Law and Diplomacy">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_GB">
-  <meta property="og:title" content="Qui sommes-nous | ESCLD">
+  <meta property="og:title" content="L’association | ESCLD">
   <meta property="og:description" content="Découvrez la mission, les valeurs et l’organisation de l’European Student Council for Law and Diplomacy (ESCLD).">
   <meta property="og:url" content="https://escld.eu/fr/about/">
   <meta property="og:image" content="https://escld.eu/assets/img/og-image.png">
@@ -34,6 +34,8 @@
   <link rel="alternate" hreflang="fr" href="https://escld.eu/fr/about/">
   <link rel="alternate" hreflang="x-default" href="https://escld.eu/about/">
   <script src="/assets/js/lang.js" defer></script>
+  <link rel="stylesheet" href="/assets/css/institution.css">
+  <script src="/assets/js/theme.js"></script>
 </head>
 
   <body>
@@ -43,24 +45,42 @@
 
     <!-- En-tête et navigation -->
     <header class="site-header">
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <a href="/fr/search/">Rechercher</a>
+        <a href="/fr/member-area/">Espace adhérents</a>
+        <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Mode nuit"><span>Jour</span><span>Nuit</span></button>
+        <div class="lang-switch" data-lang-switch role="group" aria-label="Langue"><a href="/about/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/fr/about/" hreflang="fr" lang="fr" aria-current="true" aria-label="Français">FR</a></div>
+      </div>
+    </div>
     <div class="nav-wrap">
       <a class="brand" href="/fr/" aria-label="ESCLD, accueil">
-        <img class="brand-mark" src="/assets/img/logo-escld.svg" alt="ESCLD" width="46" height="46">
+        <img class="brand-mark" src="/assets/img/logo-escld.svg" alt="" width="54" height="54">
         <span>
           <span class="brand-name">European Student Council</span>
           <span class="brand-sub">for Law and Diplomacy</span>
         </span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le menu">Menu ☰</button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le menu">Menu</button>
       <nav class="main-nav" aria-label="Navigation principale">
-        <a href="/fr/">Accueil</a>
         <a href="/fr/about/" aria-current="page">L’association</a>
-        <a href="/fr/councils/">Nos conseils</a>
+        <div class="nav-group">
+          <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="menu-conseils">Conseils</button>
+          <ul class="submenu" id="menu-conseils" hidden>
+            <li class="submenu-all"><a href="/fr/councils/">Tous les conseils</a></li>
+            <li><a href="/fr/councils/constitutional-law/">Droit constitutionnel et théorie du droit</a></li>
+            <li><a href="/fr/councils/human-rights/">Droits de l’homme et libertés fondamentales</a></li>
+            <li><a href="/fr/councils/european-institutions/">Institutions et gouvernance européennes</a></li>
+            <li><a href="/fr/councils/international-relations/">Relations internationales et diplomatie</a></li>
+            <li><a href="/fr/councils/climate-environmental-law/">Droit du climat et de l’environnement</a></li>
+            <li><a href="/fr/councils/students-representation/">Représentation mondiale des étudiants en droit et diplomatie</a></li>
+            <li><a href="/fr/councils/justice-litigation/">Justice et contentieux</a></li>
+          </ul>
+        </div>
         <a href="/fr/publications/">Publications</a>
         <a href="/fr/members/">Membres</a>
-        <a href="/fr/join/">Nous rejoindre</a>
-        <a class="nav-cta" href="/fr/contact/">Contact ↗</a>
-        <div class="lang-switch" data-lang-switch role="group" aria-label="Langue"><a href="/about/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/fr/about/" hreflang="fr" lang="fr" aria-current="true" aria-label="Français">FR</a></div>
+        <a href="/fr/contact/">Contact</a>
+        <a class="nav-cta" href="/fr/join/">Nous rejoindre</a>
       </nav>
     </div>
   </header>
@@ -70,9 +90,10 @@
       <!-- Présentation de l'association -->
       <section class="page-hero">
         <div class="page-hero-inner">
-          <div class="breadcrumb"><a href="https://escld.eu/fr/">Accueil</a> &nbsp; / &nbsp; Qui sommes-nous</div>
+          <div class="breadcrumb"><a href="/fr/">Accueil</a> &nbsp; / &nbsp; L’association</div>
 
-          <h1>Une communauté de réflexion et d’échange.</h1>
+          <h1>L’association</h1>
+<p class="page-lead">Une communauté de réflexion et d’échange.</p>
 
           <p>
             L’ESCLD rassemble des étudiants et des jeunes autour du droit, de la diplomatie et des affaires européennes.
@@ -86,7 +107,7 @@
           <div>
             <div class="small-label">Notre mission</div>
 
-            <h2>Donner une tribune aux idées et aux initiatives étudiantes.</h2>
+            <h2>Donner une tribune aux idées et aux initiatives étudiantes</h2>
 
             <p>
               L’European Student Council for Law and Diplomacy est une association étudiante indépendante qui a pour but de promouvoir l’étude, la compréhension et la diffusion des connaissances en droit, en diplomatie, en relations internationales et en affaires européennes.
@@ -115,7 +136,7 @@
           <div class="section-heading">
             <div class="small-label">Nos principes</div>
 
-            <h2>Les valeurs qui guident notre action.</h2>
+            <h2>Les valeurs qui guident notre action</h2>
           </div>
 
           <div class="feature-grid">
@@ -158,7 +179,7 @@
           <div>
             <div class="small-label">Gouvernance</div>
 
-            <h2>Une organisation structurée et participative.</h2>
+            <h2>Une organisation structurée et participative</h2>
           </div>
 
           <div>
@@ -171,7 +192,7 @@
             </p>
 
             <a class="text-link" href="/fr/contact/">
-              Poser une question sur l’organisation ↗
+              Poser une question sur l’organisation
             </a>
           </div>
         </div>
@@ -197,9 +218,9 @@
           <h3>L’ESCLD</h3>
           <div class="footer-links">
             <a href="/fr/about/">L’association</a>
-            <a href="/fr/councils/">Nos conseils</a>
+            <a href="/fr/councils/">Conseils</a>
             <a href="/fr/publications/">Publications</a>
-            <a href="/fr/members/">Membres représentants</a>
+            <a href="/fr/members/">Membres</a>
           </div>
         </nav>
         <nav class="footer-col" aria-label="S’engager">
@@ -207,8 +228,8 @@
           <div class="footer-links">
             <a href="/fr/join/">Nous rejoindre</a>
             <a href="/fr/member-area/">Espace adhérents</a>
-            <a href="/fr/contact/">Formulaire de contact</a>
-            <a href="/fr/#site-directory">Rechercher sur le site</a>
+            <a href="/fr/contact/">Contact</a>
+            <a href="/fr/search/">Rechercher</a>
           </div>
         </nav>
         <div class="footer-col footer-col--contact">
