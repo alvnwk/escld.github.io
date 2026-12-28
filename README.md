@@ -27,7 +27,7 @@ Site statique bilingue (anglais / français) publié avec GitHub Pages sur **esc
 │   │                    institution.css : design actuel, chargé en dernier (couleurs du jour en haut du fichier, de la nuit en bas)
 │   │   └── pages/       styles propres à une page (home, members, publications, article…)
 │   ├── js/              main.js (menu, formulaire), lang.js (EN/FR), theme.js (jour/nuit) et scripts de page
-│   ├── img/             logo, favicon, image de partage
+│   ├── img/             logo, favicon.svg (icône du site, avec favicon.ico à la racine), image de partage
 │   │   └── members/     photos des représentants
 │   └── fonts/           polices DM Sans et Playfair Display (licence SIL OFL)
 ├── about.html, councils.html, …   anciennes adresses : redirigent vers les nouvelles
